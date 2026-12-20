@@ -41,7 +41,7 @@ imageAlt: "|||"
 
 
 
-<p>Kołnierze rurowe, dostępne w ofercie Eco-Tech, to wyroby produkowane z różnych rodzajów stali. Wśród nich jest stal nierdzewna, węglowa i stopowa, a także żeliwo i polipropylen. Rodzaj stali warunkuje przystosowanie kołnierza rurowego do przewodzenia substancji o specyficznych właściwościach, np. żrących, a także w warunkach wysokiego ciśnienia i temperatury.</p>
+<p>Kołnierze rurowe, dostępne w ofercie Eco-Tech, to wyroby produkowane z różnych materiałów, w tym ze stali nierdzewnej, węglowej i stopowej, żeliwa oraz polipropylenu. Rodzaj materiału warunkuje przystosowanie kołnierza rurowego do przewodzenia substancji o specyficznych właściwościach, np. żrących, a także w warunkach wysokiego ciśnienia i temperatury.</p>
 
 
 

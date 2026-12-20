@@ -1,0 +1,3 @@
+﻿import fs from 'node:fs/promises';
+const dir='tmp/live-audit-2026-12-20',origin='https://ecotechnew.netlify.app';const rows=JSON.parse(await fs.readFile(`${dir}/results.json`)).results;
+const extra=[];for(const path of ['/sitemap-index.xml','/sitemap-0.xml','/robots.txt',...new Set(rows.filter(x=>x.action==='redirect').map(x=>new URL(x.target).pathname))]){const r=await fetch(origin+path,{redirect:'manual'});const body=await r.text();extra.push({path,status:r.status,location:r.headers.get('location')});if(path.includes('sitemap')||path==='/robots.txt')await fs.writeFile(`${dir}/${path.slice(1)}`,body);await new Promise(r=>setTimeout(r,150));}await fs.writeFile(`${dir}/extra.json`,JSON.stringify(extra,null,2));console.log(JSON.stringify(extra));

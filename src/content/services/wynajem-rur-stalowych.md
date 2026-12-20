@@ -110,5 +110,5 @@ imageAlt: "Wynajem rur stalowych"
 </div>
 <p class="has-small-font-size">Eco Tech Group</p>
 <hr class="wp-block-separator has-text-color has-base-color has-alpha-channel-opacity has-base-background-color has-background">
-<p>Po uzgodnieniu warunków wysyłamy odpowiednie rury stalowe z naszych zasobów magazynowych. Gdy wynajmowane rury nie są już potrzebne w miejscu wykonywanych prac, wymagana jest informacja zwrotna  na adres e-mail pracownika Eco-Tech Sp. zo.o. obsługującego daną realizacje wraz z preferowanym harmonogramem odbioru materiału.</p>
+<p>Po uzgodnieniu warunków wysyłamy odpowiednie rury stalowe z naszych zasobów magazynowych. Gdy wynajmowane rury nie są już potrzebne w miejscu wykonywanych prac, wymagana jest informacja zwrotna  na adres e-mail pracownika Eco-Tech Sp. z o.o. obsługującego daną realizacje wraz z preferowanym harmonogramem odbioru materiału.</p>
 <p class="has-medium-font-size"><strong>Wynajem rur stalowych</strong> to doskonały sposób na to, by inwestycja przebiegała sprawnie i bez utrudnień. Zapraszamy do <a href="/kontakt/">kontaktu</a>, chętnie przedstawimy szczegóły naszej oferty.</p> 

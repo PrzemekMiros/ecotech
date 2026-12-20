@@ -45,7 +45,7 @@ imageAlt: "|||||||"
 
 
 
-<p>Do budowy kominów wykorzystujemy rury stalowe dla średnic od 219-1620 mm. których jesteśmy dystrybutorem oraz producentem dla rur o średnicach trudnodostępnych do 3200mm. Jesteśmy w stanie zagwarantować szybkie terminy realizacji oraz bardzo atrakcyjne warunki współpracy. Z naszych usług korzystają zarówno finalni odbiorcy, jak i klienci pośredniczący w sprzedaży.</p>
+<p>Do budowy kominów wykorzystujemy rury stalowe o średnicach od 219 do 1620 mm, których jesteśmy dystrybutorem. Produkujemy również rury o trudno dostępnych średnicach do 3200 mm. Jesteśmy w stanie zagwarantować szybkie terminy realizacji oraz bardzo atrakcyjne warunki współpracy. Z naszych usług korzystają zarówno finalni odbiorcy, jak i klienci pośredniczący w sprzedaży.</p>
 
 
 

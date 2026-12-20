@@ -17,5 +17,8 @@ export function prepareArticle(html: string) {
     heading.setAttribute('id', id);
     return { id, text, level: Number(heading.tagName.slice(1)) };
   });
-  return { html: root.toString(), toc };
+  const readingText = parse(root.toString());
+  readingText.querySelectorAll('script, style').forEach(node => node.remove());
+  const wordCount = readingText.structuredText.match(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu)?.length ?? 0;
+  return { html: root.toString(), toc, readingMinutes: Math.max(1, Math.ceil(wordCount / 200)) };
 }

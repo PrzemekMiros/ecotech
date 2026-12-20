@@ -51,7 +51,7 @@ imageAlt: "|||"
 
 
 
-<p>Spawanie i produkcja rurociągów stalowych to usługa, która pozwala na budowę dowolnie zaprojektowanego rurociągu. Nasi specjaliści umiejętnie dobierają gatunek stali, typ <a class="rank-math-link" href="/kolnierze-rurowe/"><strong>kołnierzy</strong></a> oraz długość odcinków <strong><a href="/rury-stalowe/">rur stalowych</a></strong>, aby jak najlepiej sprostać wymaganiom danej inwestycji. </p>
+<p>Spawanie i produkcja rurociągów stalowych to usługa, która pozwala na budowę dowolnie zaprojektowanego rurociągu. Nasi specjaliści umiejętnie dobierają gatunek stali, typ <a class="rank-math-link" href="/produkty/kolnierze-rurowe/"><strong>kołnierzy</strong></a> oraz długość odcinków <strong><a href="/rury-stalowe/">rur stalowych</a></strong>, aby jak najlepiej sprostać wymaganiom danej inwestycji. </p>
 
 
 

@@ -48,7 +48,7 @@ imageAlt: "119(1)"
 
 
 
-<p>W 2024 roku ceny stali podlegają wpływom wielu różnych czynników, co sprawia, że są one dość dynamiczne. W ostatnim kwartale tego roku, średnia cena za kilogram stali wynosi około <strong>80 groszy</strong>. Jednakże, w zależności od gatunku, może ona wahać się od <strong>70 groszy</strong> do nawet <strong>1 złotego</strong>. Taka rozpiętość wynika z:</p>
+<p>W 2024 roku ceny stali podlegają wpływom wielu różnych czynników, co sprawia, że są one dość dynamiczne. Porównując ceny, należy uwzględnić rodzaj wyrobu, gatunek stali, jednostkę, datę i źródło notowania. Różnice cen wynikają między innymi z:</p>
 
 
 
@@ -200,7 +200,7 @@ imageAlt: "119(1)"
 
 
 
-<p>Od połowy 2020 roku na rynku stali wystąpiły silne wzrosty cen notowano, które były spowodowane zarówno wzrostem cen surowców, jak ruda żelaza i złom stalowy, jak i utrzymywaniem wysokiej produkcji stali przez Chiny.</p>
+<p>Od połowy 2020 roku na rynku stali wystąpiły silne wzrosty cen, które były spowodowane zarówno wzrostem cen surowców, jak ruda żelaza i złom stalowy, jak i utrzymywaniem wysokiej produkcji stali przez Chiny.</p>
 
 
 

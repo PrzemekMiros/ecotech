@@ -51,7 +51,7 @@ imageAlt: "||"
 
 
 
-<p>W skupie rur stalowych, działającym w ramach Eco-Tech, mogą Państwo liczyć na uczciwą ofertę. Nie zaniżamy wartości skupywanych rur stalowych. W celu poznania wstępnej wyceny, nie ma konieczności odwiedzania naszego skupu rur stalowych osobiście. </p>
+<p>W skupie rur stalowych, działającym w ramach Eco-Tech, mogą Państwo liczyć na uczciwą ofertę. Nie zaniżamy wartości skupowanych rur stalowych. W celu poznania wstępnej wyceny, nie ma konieczności odwiedzania naszego skupu rur stalowych osobiście. </p>
 
 
 
@@ -67,7 +67,7 @@ imageAlt: "||"
 
 <div class="wp-block-columns">
 <div class="wp-block-column">
-<p><strong>Zostały Ci rury stalowe pozostałe po inwestycji lub z nadwyżek produkcyjnych? Wstępną wycenę dokonujemy na podstawie zdjęć towaru. Napisz do nas!</strong></p>
+<p><strong>Zostały Ci rury stalowe pozostałe po inwestycji lub z nadwyżek produkcyjnych? Wstępną wycenę przygotowujemy na podstawie zdjęć towaru. Napisz do nas!</strong></p>
 </div>
 
 

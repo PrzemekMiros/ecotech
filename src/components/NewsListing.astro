@@ -8,7 +8,9 @@ import { itemListSchema } from '../lib/structured-data';
 interface Props { category?: 'Właściwości mechaniczne stali' | 'Wymiary rur stalowych' }
 const { category } = Astro.props;
 const title = category ?? 'Aktualności';
-const posts = (await getCollection('news')).filter(post => !category || post.data.category === category).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const allPosts = await getCollection('news');
+const availableCategories = new Set(allPosts.map(post => post.data.category));
+const posts = allPosts.filter(post => !category || post.data.category === category).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const formatDate = new Intl.DateTimeFormat('pl-PL', { day: '2-digit', month: 'long', year: 'numeric' });
 const featuredImages = {
   Aktualności: { src: '/img/main/eco-tech-o-firmie.jpg', alt: 'Eco Tech Group' },
@@ -28,7 +30,7 @@ const featuredImages = {
         { label: 'Wszystkie artykuły', href: '/aktualnosci/', active: !category },
         { label: 'Właściwości mechaniczne stali', href: '/wlasciwosci-mechaniczne-stali/', active: category === 'Właściwości mechaniczne stali' },
         { label: 'Wymiary rur stalowych', href: '/wymiary-rur-stalowych/', active: category === 'Wymiary rur stalowych' }
-      ].map(item => <a href={item.href} aria-current={item.active ? 'page' : undefined} class:list={['border px-4 py-3 text-sm font-semibold', item.active ? 'border-accent-1 bg-accent-1 text-white' : 'border-accent-1/20 text-accent-1 hover:bg-mist']}>{item.label}</a>)}
+      ].filter(item => item.href === '/aktualnosci/' || availableCategories.has(item.label)).map(item => <a href={item.href} aria-current={item.active ? 'page' : undefined} class:list={['border px-4 py-3 text-sm font-semibold', item.active ? 'border-accent-1 bg-accent-1 text-white' : 'border-accent-1/20 text-accent-1 hover:bg-mist']}>{item.label}</a>)}
     </nav>
     {posts.length === 0 && <p class="text-ink/70">Artykuły w tej kategorii pojawią się wkrótce.</p>}
     <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">

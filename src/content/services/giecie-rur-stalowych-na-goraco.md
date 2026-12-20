@@ -21,7 +21,7 @@ imageAlt: "Gięcie rur stalowych na gorąco"
 <li>Rury: Ø 1016mm</li>
 <li>Profile RHS: 600 x 400 x 25mm</li>
 <li>Profile SHS: 500 x 500 x 25mm</li>
-<li>Teowniki: HEA 1000, IPE 1000 mm</li>
+<li>Dwuteowniki: HEA 1000, IPE 1000 mm</li>
 </ul>
 <p>Promień gięcia: 2,5xD do ∞xD (brak ograniczenia wielkości promienia)</p>
 <p style="font-size:21px"></p>

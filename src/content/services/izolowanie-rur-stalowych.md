@@ -96,7 +96,7 @@ imageAlt: "|||||||"
 
 <div class="wp-block-column">
 <ul>
-<li>zewnętrzne powłoki antykorozyjne SYNERGY klasa izolacji A50, B50, C50Norma wykonania PN-EN 12 068:2002</li>
+<li>zewnętrzne powłoki antykorozyjne SYNERGY klasa izolacji A50, B50, C50; norma wykonania PN-EN 12068:2002</li>
 
 
 
@@ -144,7 +144,7 @@ imageAlt: "|||||||"
 <div class="wp-block-columns">
 <div class="wp-block-column">
 <ul>
-<li>wysoka odporność na uszkodzenia mechaniczne,</li>
+<li>wysoką odporność na uszkodzenia mechaniczne,</li>
 
 
 
@@ -152,7 +152,7 @@ imageAlt: "|||||||"
 
 
 
-<li>wysoka przyczepność izolacji do powierzchni rury,</li>
+<li>wysoką przyczepność izolacji do powierzchni rury,</li>
 </ul>
 </div>
 
@@ -164,11 +164,11 @@ imageAlt: "|||||||"
 
 
 
-<li>ochrona antykorozyjna podziemnych rurociągów na około 50 lat,</li>
+<li>ochronę antykorozyjną podziemnych rurociągów na około 50 lat,</li>
 
 
 
-<li>całkowita ochrona spawów rur stalowych,</li>
+<li>całkowitą ochronę spawów rur stalowych,</li>
 
 
 
@@ -176,7 +176,7 @@ imageAlt: "|||||||"
 
 
 
-<li>jednostkowej rezystancji przejścia gazociągu.</li>
+
 </ul>
 </div>
 </div>
@@ -212,7 +212,7 @@ imageAlt: "|||||||"
 
 
 
-<li>rurociągi pozostałe przemysłowe o temperaturze pracy w zakresie -70oC do +50oC,</li>
+<li>rurociągi pozostałe przemysłowe o temperaturze pracy w zakresie −70 °C do +50 °C,</li>
 
 
 
@@ -224,7 +224,7 @@ imageAlt: "|||||||"
 
 
 
-<li>rurociągi pozostałe przemysłowe o temperaturze pracy w zakresie -70oC do +600oC,</li>
+<li>rurociągi pozostałe przemysłowe o temperaturze pracy w zakresie −70 °C do +600 °C,</li>
 </ul>
 </div>
 

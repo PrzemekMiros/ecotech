@@ -59,7 +59,7 @@ imageAlt: "||||||"
 
 
 
-<p>Podpory mostowe inaczej nazywane są przyczółkami. Znajdują wykorzystanie podczas budowy różnego rodzaju konstrukcji, w tym zwłaszcza mostów i wiaduktów. Ich rola sprowadza się do przekazywania ciężaru własnego konstrukcji na grunt. </p>
+<p>Podpory mostowe dzielą się na podpory skrajne, nazywane przyczółkami, oraz podpory pośrednie, czyli filary. Znajdują wykorzystanie podczas budowy różnego rodzaju konstrukcji, w tym zwłaszcza mostów i wiaduktów. Ich rola sprowadza się do przekazywania ciężaru własnego konstrukcji na grunt. </p>
 
 
 
@@ -83,7 +83,7 @@ imageAlt: "||||||"
 
 
 
-<p>Produkcja podpór mostowych w Eco-Tech obejmuje zarówno wytwarzanie podpór skrajnych (tzw. przyczółki), jak i podpór pośrednich, zwanych filarami. Nie ma narzuca ograniczeń co do długości, średnicy czy kształtu wyrobów.</p>
+<p>Produkcja podpór mostowych w Eco-Tech obejmuje zarówno wytwarzanie podpór skrajnych (tzw. przyczółki), jak i podpór pośrednich, zwanych filarami. Długość, średnicę i kształt wyrobów ustalamy indywidualnie przy przygotowaniu oferty.</p>
 
 
 

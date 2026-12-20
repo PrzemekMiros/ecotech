@@ -55,7 +55,7 @@ imageAlt: "||"
 
 
 
-<p>Laminowanie rur stalowych zapewnia im dodatkowe zabezpieczenie przed korozją oraz uszkodzeniami mechanicznymi, do których może dojść na skutek prac związanych z przeciskami, przewiertami i innymi metodami bez wykopowymi. </p>
+<p>Laminowanie rur stalowych zapewnia im dodatkowe zabezpieczenie przed korozją oraz uszkodzeniami mechanicznymi, do których może dojść na skutek prac związanych z przeciskami, przewiertami i innymi metodami bezwykopowymi. </p>
 
 
 
@@ -65,7 +65,7 @@ imageAlt: "||"
 
 
 
-<h2 class="wp-block-heading">Czym jest laminat żywiczno szklany?</h2>
+<h2 class="wp-block-heading">Czym jest laminat żywiczno-szklany?</h2>
 
 
 
@@ -103,7 +103,7 @@ imageAlt: "||"
 
 
 
-<h3 class="wp-block-heading">Ochrona przed korozja i uszkodzeniami</h3>
+<h3 class="wp-block-heading">Ochrona przed korozją i uszkodzeniami</h3>
 
 
 
@@ -120,7 +120,7 @@ imageAlt: "||"
 
 
 
-<li>inna kolorystyka powłoki na zamówienie.,</li>
+<li>inna kolorystyka powłoki na zamówienie.</li>
 
 
 

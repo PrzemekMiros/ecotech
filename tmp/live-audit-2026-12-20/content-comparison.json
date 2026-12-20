@@ -1,0 +1,953 @@
+[
+  {
+    "row": 2,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/baza-wiedzy/",
+    "path": "/baza-wiedzy/"
+  },
+  {
+    "row": 3,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/certyfikaty/",
+    "path": "/certyfikaty/"
+  },
+  {
+    "row": 4,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/dn-nps-i-srednica-zewnetrzna-rury-dlaczego-te-wartosci-nie-sa-tym-samym/",
+    "path": "/dn-nps-i-srednica-zewnetrzna-rury-dlaczego-te-wartosci-nie-sa-tym-samym/"
+  },
+  {
+    "row": 5,
+    "same": true,
+    "path": "/do-pobrania/"
+  },
+  {
+    "row": 7,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/about-the-company/",
+    "path": "/en/about-the-company/"
+  },
+  {
+    "row": 8,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/ceny-stali-na-rynku-w-2021-roku/",
+    "path": "/en/ceny-stali-na-rynku-w-2021-roku/"
+  },
+  {
+    "row": 9,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/certificates/",
+    "path": "/en/certificates/"
+  },
+  {
+    "row": 10,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/contact/",
+    "path": "/en/contact/"
+  },
+  {
+    "row": 11,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/downloads/",
+    "path": "/en/downloads/"
+  },
+  {
+    "row": 12,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/general-terms-and-conditions-of-sale/",
+    "path": "/en/general-terms-and-conditions-of-sale/"
+  },
+  {
+    "row": 13,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-1016-x-11-mm/",
+    "path": "/en/insulated-steel-pipe-fi-1016-x-11-mm/"
+  },
+  {
+    "row": 14,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-1016-x-11-mm-2/",
+    "path": "/en/insulated-steel-pipe-fi-1016-x-11-mm-2/"
+  },
+  {
+    "row": 15,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-1143-x-125-mm/",
+    "path": "/en/insulated-steel-pipe-fi-1143-x-125-mm/"
+  },
+  {
+    "row": 16,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-1143-x-125-mm-2/",
+    "path": "/en/insulated-steel-pipe-fi-1143-x-125-mm-2/"
+  },
+  {
+    "row": 17,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-1339-x-10-mm/",
+    "path": "/en/insulated-steel-pipe-fi-1339-x-10-mm/"
+  },
+  {
+    "row": 18,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-1339-x-10-mm-2/",
+    "path": "/en/insulated-steel-pipe-fi-1339-x-10-mm-2/"
+  },
+  {
+    "row": 19,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-1420-x-11-mm/",
+    "path": "/en/insulated-steel-pipe-fi-1420-x-11-mm/"
+  },
+  {
+    "row": 20,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-1420-x-11-mm-2/",
+    "path": "/en/insulated-steel-pipe-fi-1420-x-11-mm-2/"
+  },
+  {
+    "row": 21,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-2191-x-88-mm/",
+    "path": "/en/insulated-steel-pipe-fi-2191-x-88-mm/"
+  },
+  {
+    "row": 22,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-2191-x-88-mm-2/",
+    "path": "/en/insulated-steel-pipe-fi-2191-x-88-mm-2/"
+  },
+  {
+    "row": 23,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-273-x-71-mm/",
+    "path": "/en/insulated-steel-pipe-fi-273-x-71-mm/"
+  },
+  {
+    "row": 24,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-273-x-71-mm-2/",
+    "path": "/en/insulated-steel-pipe-fi-273-x-71-mm-2/"
+  },
+  {
+    "row": 25,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-426-x-142-mm/",
+    "path": "/en/insulated-steel-pipe-fi-426-x-142-mm/"
+  },
+  {
+    "row": 26,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-426-x-142-mm-2/",
+    "path": "/en/insulated-steel-pipe-fi-426-x-142-mm-2/"
+  },
+  {
+    "row": 27,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-508-x-71-mm/",
+    "path": "/en/insulated-steel-pipe-fi-508-x-71-mm/"
+  },
+  {
+    "row": 28,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-508-x-71-mm-2/",
+    "path": "/en/insulated-steel-pipe-fi-508-x-71-mm-2/"
+  },
+  {
+    "row": 29,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-620-x-9-mm/",
+    "path": "/en/insulated-steel-pipe-fi-620-x-9-mm/"
+  },
+  {
+    "row": 30,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-620-x-9-mm-2/",
+    "path": "/en/insulated-steel-pipe-fi-620-x-9-mm-2/"
+  },
+  {
+    "row": 31,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-813-x-11-mm/",
+    "path": "/en/insulated-steel-pipe-fi-813-x-11-mm/"
+  },
+  {
+    "row": 32,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipe-fi-813-x-11-mm-2/",
+    "path": "/en/insulated-steel-pipe-fi-813-x-11-mm-2/"
+  },
+  {
+    "row": 33,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/insulated-steel-pipes/",
+    "path": "/en/insulated-steel-pipes/"
+  },
+  {
+    "row": 34,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/klasyfikacja-rur-stalowych-wedlug-zastosowania/",
+    "path": "/en/klasyfikacja-rur-stalowych-wedlug-zastosowania/"
+  },
+  {
+    "row": 35,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/news/",
+    "path": "/en/news/"
+  },
+  {
+    "row": 36,
+    "same": true,
+    "path": "/en/privacy-policy/"
+  },
+  {
+    "row": 37,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/proces-produkcji-rur/",
+    "path": "/en/proces-produkcji-rur/"
+  },
+  {
+    "row": 38,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/production/",
+    "path": "/en/production/"
+  },
+  {
+    "row": 39,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/production/combiwall-pipe-wall-panels/",
+    "path": "/en/production/combiwall-pipe-wall-panels/"
+  },
+  {
+    "row": 40,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/production/pipe-piles/",
+    "path": "/en/production/pipe-piles/"
+  },
+  {
+    "row": 41,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/production/pipe-struts/",
+    "path": "/en/production/pipe-struts/"
+  },
+  {
+    "row": 42,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/production/production-of-bridge-supports/",
+    "path": "/en/production/production-of-bridge-supports/"
+  },
+  {
+    "row": 43,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/production/production-of-industrial-chimneys/",
+    "path": "/en/production/production-of-industrial-chimneys/"
+  },
+  {
+    "row": 44,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/production/production-of-pipe-flanges/",
+    "path": "/en/production/production-of-pipe-flanges/"
+  },
+  {
+    "row": 45,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/production/production-of-segmented-elbows/",
+    "path": "/en/production/production-of-segmented-elbows/"
+  },
+  {
+    "row": 46,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/production/production-of-steel-tanks/",
+    "path": "/en/production/production-of-steel-tanks/"
+  },
+  {
+    "row": 47,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/production/sheet-metal-production-and-rolling/",
+    "path": "/en/production/sheet-metal-production-and-rolling/"
+  },
+  {
+    "row": 48,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/production/spacer-skids/",
+    "path": "/en/production/spacer-skids/"
+  },
+  {
+    "row": 50,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-bez-szwu-1143-x-5/",
+    "path": "/en/rura-stalowa-bez-szwu-1143-x-5/"
+  },
+  {
+    "row": 51,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-bez-szwu-159-x-16/",
+    "path": "/en/rura-stalowa-bez-szwu-159-x-16/"
+  },
+  {
+    "row": 52,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-bez-szwu-2445-x-125/",
+    "path": "/en/rura-stalowa-bez-szwu-2445-x-125/"
+  },
+  {
+    "row": 53,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-bez-szwu-3556-x-11/",
+    "path": "/en/rura-stalowa-bez-szwu-3556-x-11/"
+  },
+  {
+    "row": 54,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-bez-szwu-426-x-63/",
+    "path": "/en/rura-stalowa-bez-szwu-426-x-63/"
+  },
+  {
+    "row": 55,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-bez-szwu-530-x-88/",
+    "path": "/en/rura-stalowa-bez-szwu-530-x-88/"
+  },
+  {
+    "row": 56,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-bez-szwu-88-9-x-4-5-kotlowa/",
+    "path": "/en/rura-stalowa-bez-szwu-88-9-x-4-5-kotlowa/"
+  },
+  {
+    "row": 57,
+    "same": true,
+    "path": "/en/rura-stalowa-dwudzielna-1220-x-9/"
+  },
+  {
+    "row": 58,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-dwudzielna-127-x-56/",
+    "path": "/en/rura-stalowa-dwudzielna-127-x-56/"
+  },
+  {
+    "row": 59,
+    "same": true,
+    "path": "/en/rura-stalowa-dwudzielna-159-x-45/"
+  },
+  {
+    "row": 60,
+    "same": true,
+    "path": "/en/rura-stalowa-dwudzielna-273-x-142/"
+  },
+  {
+    "row": 61,
+    "same": true,
+    "path": "/en/rura-stalowa-dwudzielna-4064-x-11/"
+  },
+  {
+    "row": 62,
+    "same": true,
+    "path": "/en/rura-stalowa-dwudzielna-508-x-142/"
+  },
+  {
+    "row": 63,
+    "same": true,
+    "path": "/en/rura-stalowa-dwudzielna-610-x-71/"
+  },
+  {
+    "row": 64,
+    "same": true,
+    "path": "/en/rura-stalowa-dwudzielna-720-x-88/"
+  },
+  {
+    "row": 65,
+    "same": true,
+    "path": "/en/rura-stalowa-dwudzielna-920-x-9/"
+  },
+  {
+    "row": 66,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-uzywana-1220-x-20/",
+    "path": "/en/rura-stalowa-uzywana-1220-x-20/"
+  },
+  {
+    "row": 67,
+    "same": true,
+    "path": "/en/rura-stalowa-uzywana-127-x-11/"
+  },
+  {
+    "row": 68,
+    "same": true,
+    "path": "/en/rura-stalowa-uzywana-159-x-9/"
+  },
+  {
+    "row": 69,
+    "same": true,
+    "path": "/en/rura-stalowa-uzywana-2445-x-8/"
+  },
+  {
+    "row": 70,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-uzywana-3556-x-63/",
+    "path": "/en/rura-stalowa-uzywana-3556-x-63/"
+  },
+  {
+    "row": 71,
+    "same": true,
+    "path": "/en/rura-stalowa-uzywana-457-x-10/"
+  },
+  {
+    "row": 72,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-uzywana-610-x-125/",
+    "path": "/en/rura-stalowa-uzywana-610-x-125/"
+  },
+  {
+    "row": 73,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-uzywana-720-x-16/",
+    "path": "/en/rura-stalowa-uzywana-720-x-16/"
+  },
+  {
+    "row": 74,
+    "same": true,
+    "path": "/en/rura-stalowa-uzywana-920-x-20/"
+  },
+  {
+    "row": 75,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-w-izolacji-1016-x-11/",
+    "path": "/en/rura-stalowa-w-izolacji-1016-x-11/"
+  },
+  {
+    "row": 76,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-w-izolacji-1143-x-125/",
+    "path": "/en/rura-stalowa-w-izolacji-1143-x-125/"
+  },
+  {
+    "row": 77,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-w-izolacji-1339-x-10/",
+    "path": "/en/rura-stalowa-w-izolacji-1339-x-10/"
+  },
+  {
+    "row": 78,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-w-izolacji-1420-x-11/",
+    "path": "/en/rura-stalowa-w-izolacji-1420-x-11/"
+  },
+  {
+    "row": 79,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-w-izolacji-2191-x-88/",
+    "path": "/en/rura-stalowa-w-izolacji-2191-x-88/"
+  },
+  {
+    "row": 80,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-w-izolacji-273-x-71/",
+    "path": "/en/rura-stalowa-w-izolacji-273-x-71/"
+  },
+  {
+    "row": 81,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-w-izolacji-426-x-142/",
+    "path": "/en/rura-stalowa-w-izolacji-426-x-142/"
+  },
+  {
+    "row": 82,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-w-izolacji-508-x-71/",
+    "path": "/en/rura-stalowa-w-izolacji-508-x-71/"
+  },
+  {
+    "row": 83,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-w-izolacji-620-x-9/",
+    "path": "/en/rura-stalowa-w-izolacji-620-x-9/"
+  },
+  {
+    "row": 84,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-w-izolacji-813-x-11/",
+    "path": "/en/rura-stalowa-w-izolacji-813-x-11/"
+  },
+  {
+    "row": 85,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-spiralnym-1016-x-8/",
+    "path": "/en/rura-stalowa-ze-szwem-spiralnym-1016-x-8/"
+  },
+  {
+    "row": 86,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-spiralnym-1143-x-88/",
+    "path": "/en/rura-stalowa-ze-szwem-spiralnym-1143-x-88/"
+  },
+  {
+    "row": 87,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-spiralnym-1339-x-71/",
+    "path": "/en/rura-stalowa-ze-szwem-spiralnym-1339-x-71/"
+  },
+  {
+    "row": 88,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-spiralnym-1420-x-8/",
+    "path": "/en/rura-stalowa-ze-szwem-spiralnym-1420-x-8/"
+  },
+  {
+    "row": 89,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-spiralnym-2191-x-56/",
+    "path": "/en/rura-stalowa-ze-szwem-spiralnym-2191-x-56/"
+  },
+  {
+    "row": 90,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-spiralnym-273-x-45/",
+    "path": "/en/rura-stalowa-ze-szwem-spiralnym-273-x-45/"
+  },
+  {
+    "row": 91,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-spiralnym-426-x-10/",
+    "path": "/en/rura-stalowa-ze-szwem-spiralnym-426-x-10/"
+  },
+  {
+    "row": 92,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-spiralnym-530-x-125/",
+    "path": "/en/rura-stalowa-ze-szwem-spiralnym-530-x-125/"
+  },
+  {
+    "row": 93,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-spiralnym-620-x-63/",
+    "path": "/en/rura-stalowa-ze-szwem-spiralnym-620-x-63/"
+  },
+  {
+    "row": 94,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-spiralnym-813-x-8/",
+    "path": "/en/rura-stalowa-ze-szwem-spiralnym-813-x-8/"
+  },
+  {
+    "row": 95,
+    "same": true,
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-1016-x-10-precyzyjna/"
+  },
+  {
+    "row": 96,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-wzdluznym-1020-x-9/",
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-1020-x-9/"
+  },
+  {
+    "row": 97,
+    "same": true,
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-1143-x-11-precyzyjna/"
+  },
+  {
+    "row": 98,
+    "same": true,
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-1220-x-88-konstrukcyjna/"
+  },
+  {
+    "row": 99,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-wzdluznym-127-x-142/",
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-127-x-142/"
+  },
+  {
+    "row": 100,
+    "same": true,
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-127-x-5-konstrukcyjna/"
+  },
+  {
+    "row": 101,
+    "same": true,
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-1339-x-9-precyzyjna/"
+  },
+  {
+    "row": 102,
+    "same": true,
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-1420-x-10-precyzyjna/"
+  },
+  {
+    "row": 103,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-wzdluznym-159-x-12/",
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-159-x-12/"
+  },
+  {
+    "row": 104,
+    "same": true,
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-2191-x-16-konstrukcyjna/"
+  },
+  {
+    "row": 105,
+    "same": true,
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-2191-x-8-precyzyjna/"
+  },
+  {
+    "row": 106,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-wzdluznym-2445-x-10/",
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-2445-x-10/"
+  },
+  {
+    "row": 107,
+    "same": true,
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-273-x-125-konstrukcyjna/"
+  },
+  {
+    "row": 108,
+    "same": true,
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-273-x-63-precyzyjna/"
+  },
+  {
+    "row": 109,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-wzdluznym-3556-x-88/",
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-3556-x-88/"
+  },
+  {
+    "row": 110,
+    "same": true,
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-4064-x-10-konstrukcyjna/"
+  },
+  {
+    "row": 111,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-wzdluznym-426-x-125-precyzyjna/",
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-426-x-125-precyzyjna/"
+  },
+  {
+    "row": 112,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/rura-stalowa-ze-szwem-wzdluznym-457-x-125/",
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-457-x-125/"
+  },
+  {
+    "row": 113,
+    "same": true,
+    "path": "/en/rura-stalowa-ze-szwem-wzdluznym-508-x-125-konstrukcyjna/"
+  },
+  {
+    "row": 228,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-1339-x-9-mm-precyzyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-1339-x-9-mm-precyzyjna-2/"
+  },
+  {
+    "row": 229,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-1420-x-10-mm-precyzyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-1420-x-10-mm-precyzyjna/"
+  },
+  {
+    "row": 230,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-1420-x-10-mm-precyzyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-1420-x-10-mm-precyzyjna-2/"
+  },
+  {
+    "row": 232,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-159-x-12-mm-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-159-x-12-mm-2/"
+  },
+  {
+    "row": 233,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-2191-x-16-mm-konstrukcyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-2191-x-16-mm-konstrukcyjna/"
+  },
+  {
+    "row": 234,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-2191-x-16-mm-konstrukcyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-2191-x-16-mm-konstrukcyjna-2/"
+  },
+  {
+    "row": 235,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-2191-x-8-mm-precyzyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-2191-x-8-mm-precyzyjna/"
+  },
+  {
+    "row": 236,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-2191-x-8-mm-precyzyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-2191-x-8-mm-precyzyjna-2/"
+  },
+  {
+    "row": 237,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-2445-x-10-mm/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-2445-x-10-mm/"
+  },
+  {
+    "row": 238,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-2445-x-10-mm-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-2445-x-10-mm-2/"
+  },
+  {
+    "row": 239,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-273-x-125-mm-konstrukcyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-273-x-125-mm-konstrukcyjna/"
+  },
+  {
+    "row": 240,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-273-x-125-mm-konstrukcyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-273-x-125-mm-konstrukcyjna-2/"
+  },
+  {
+    "row": 241,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-273-x-63-mm-precyzyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-273-x-63-mm-precyzyjna/"
+  },
+  {
+    "row": 242,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-273-x-63-mm-precyzyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-273-x-63-mm-precyzyjna-2/"
+  },
+  {
+    "row": 243,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-3556-x-88-mm/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-3556-x-88-mm/"
+  },
+  {
+    "row": 244,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-3556-x-88-mm-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-3556-x-88-mm-2/"
+  },
+  {
+    "row": 245,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-4064-x-10-mm-konstrukcyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-4064-x-10-mm-konstrukcyjna/"
+  },
+  {
+    "row": 246,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-4064-x-10-mm-konstrukcyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-4064-x-10-mm-konstrukcyjna-2/"
+  },
+  {
+    "row": 247,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-426-x-125-mm-precyzyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-426-x-125-mm-precyzyjna/"
+  },
+  {
+    "row": 248,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-426-x-125-mm-precyzyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-426-x-125-mm-precyzyjna-2/"
+  },
+  {
+    "row": 249,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-457-x-125-mm/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-457-x-125-mm/"
+  },
+  {
+    "row": 250,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-457-x-125-mm-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-457-x-125-mm-2/"
+  },
+  {
+    "row": 251,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-508-x-125-mm-konstrukcyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-508-x-125-mm-konstrukcyjna/"
+  },
+  {
+    "row": 252,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-508-x-125-mm-konstrukcyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-508-x-125-mm-konstrukcyjna-2/"
+  },
+  {
+    "row": 253,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-508-x-63-mm-precyzyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-508-x-63-mm-precyzyjna/"
+  },
+  {
+    "row": 254,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-508-x-63-mm-precyzyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-508-x-63-mm-precyzyjna-2/"
+  },
+  {
+    "row": 255,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-530-x-63-mm/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-530-x-63-mm/"
+  },
+  {
+    "row": 256,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-530-x-63-mm-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-530-x-63-mm-2/"
+  },
+  {
+    "row": 257,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-610-x-63-mm-konstrukcyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-610-x-63-mm-konstrukcyjna/"
+  },
+  {
+    "row": 258,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-610-x-63-mm-konstrukcyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-610-x-63-mm-konstrukcyjna-2/"
+  },
+  {
+    "row": 259,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-620-x-88-mm-precyzyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-620-x-88-mm-precyzyjna/"
+  },
+  {
+    "row": 260,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-620-x-88-mm-precyzyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-620-x-88-mm-precyzyjna-2/"
+  },
+  {
+    "row": 261,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-711-x-88-mm/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-711-x-88-mm/"
+  },
+  {
+    "row": 262,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-711-x-88-mm-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-711-x-88-mm-2/"
+  },
+  {
+    "row": 263,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-720-x-8-mm-konstrukcyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-720-x-8-mm-konstrukcyjna/"
+  },
+  {
+    "row": 264,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-720-x-8-mm-konstrukcyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-720-x-8-mm-konstrukcyjna-2/"
+  },
+  {
+    "row": 265,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-813-x-10-mm-precyzyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-813-x-10-mm-precyzyjna/"
+  },
+  {
+    "row": 266,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-813-x-10-mm-precyzyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-813-x-10-mm-precyzyjna-2/"
+  },
+  {
+    "row": 267,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-914-x-9-mm/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-914-x-9-mm/"
+  },
+  {
+    "row": 268,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-914-x-9-mm-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-914-x-9-mm-2/"
+  },
+  {
+    "row": 269,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-920-x-88-mm-konstrukcyjna/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-920-x-88-mm-konstrukcyjna/"
+  },
+  {
+    "row": 270,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-pipe-with-longitudinal-seam-fi-920-x-88-mm-konstrukcyjna-2/",
+    "path": "/en/steel-pipe-with-longitudinal-seam-fi-920-x-88-mm-konstrukcyjna-2/"
+  },
+  {
+    "row": 271,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-prices-are-rising-again-a-temporary-increase-or-a-new-price-level/",
+    "path": "/en/steel-prices-are-rising-again-a-temporary-increase-or-a-new-price-level/"
+  },
+  {
+    "row": 272,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/steel-twin-pipes/",
+    "path": "/en/steel-twin-pipes/"
+  },
+  {
+    "row": 273,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/two-piece-steel-pipe-fi-1220-x-9-mm/",
+    "path": "/en/two-piece-steel-pipe-fi-1220-x-9-mm/"
+  },
+  {
+    "row": 274,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/two-piece-steel-pipe-fi-1220-x-9-mm-2/",
+    "path": "/en/two-piece-steel-pipe-fi-1220-x-9-mm-2/"
+  },
+  {
+    "row": 275,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/two-piece-steel-pipe-fi-127-x-56-mm/",
+    "path": "/en/two-piece-steel-pipe-fi-127-x-56-mm/"
+  },
+  {
+    "row": 276,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/two-piece-steel-pipe-fi-127-x-56-mm-2/",
+    "path": "/en/two-piece-steel-pipe-fi-127-x-56-mm-2/"
+  },
+  {
+    "row": 277,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/two-piece-steel-pipe-fi-159-x-45-mm/",
+    "path": "/en/two-piece-steel-pipe-fi-159-x-45-mm/"
+  },
+  {
+    "row": 278,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/two-piece-steel-pipe-fi-159-x-45-mm-2/",
+    "path": "/en/two-piece-steel-pipe-fi-159-x-45-mm-2/"
+  },
+  {
+    "row": 282,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/two-piece-steel-pipe-fi-4064-x-11-mm-2/",
+    "path": "/en/two-piece-steel-pipe-fi-4064-x-11-mm-2/"
+  },
+  {
+    "row": 284,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/two-piece-steel-pipe-fi-508-x-142-mm-2/",
+    "path": "/en/two-piece-steel-pipe-fi-508-x-142-mm-2/"
+  },
+  {
+    "row": 289,
+    "same": true,
+    "canonical": "https://ecotechgroup.pl/en/two-piece-steel-pipe-fi-920-x-9-mm/",
+    "path": "/en/two-piece-steel-pipe-fi-920-x-9-mm/"
+  }
+]
