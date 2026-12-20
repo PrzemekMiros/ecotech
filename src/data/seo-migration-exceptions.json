@@ -1,0 +1,8 @@
+{
+  "skippedRows": [1948, 1950, 1955, 1959],
+  "skippedReason": "User explicitly requested skipping the four self-redirects.",
+  "missingContentRows": [49],
+  "missingContentReason": "The original URL returns HTTP 404; no replacement content has been invented.",
+  "keepInsteadOfRestoreRows": [306],
+  "keepInsteadOfRestoreReason": "The same /rury-stalowe path with a trailing slash is marked keep; preserve the current catalog for both slash variants."
+}

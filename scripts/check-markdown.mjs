@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
+import { migrationRule, preservedPath } from '../src/lib/seo-migration.mjs';
 
 // No network/deployment needed: execute the actual built Netlify Edge function
 // against the prerendered HTML it will receive from the CDN in production.
@@ -86,12 +87,17 @@ for await (const file of htmlFiles('dist')) {
   const pathname = '/' + path.relative('dist', file).replaceAll('\\', '/').replace(/index\.html$/, '');
   const html = await readFile(file, 'utf8');
   const response = await run(pathname, html);
+  const rule = migrationRule(pathname);
+  if (['redirect', 'gone'].includes(rule?.action)) {
+    assert.equal(response.status, rule.action === 'redirect' ? 301 : 410, pathname);
+    continue;
+  }
   assert.equal(response.status, 200, pathname);
   assert.match(response.headers.get('content-type'), /^text\/markdown/, pathname);
   assertVary(response);
   const markdown = await response.text();
   assert.match(markdown, /^# /m, pathname);
-  assert.ok(markdown.includes(`Canonical URL: ${origin}${pathname}`), pathname);
+  assert.ok(markdown.includes(`Canonical URL: ${origin}${preservedPath(pathname)}`), pathname);
   assert.doesNotMatch(markdown, /<script\b|<form\b|application\/ld\+json/i, pathname);
   if (pathname === '/rury-stalowe-bez-szwu/') assert.match(markdown, /https:\/\/ecotechgroup.pl\/rura-stalowa-bez-szwu-/);
   if (pathname === '/rura-stalowa-bez-szwu-fi-133-9-x-12-mm/') {

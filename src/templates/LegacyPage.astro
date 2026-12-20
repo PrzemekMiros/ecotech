@@ -1,0 +1,6 @@
+---
+import { legacyPageResponse } from '../lib/legacy-page';
+
+export const prerender = true;
+return await legacyPageResponse(Astro.url.pathname);
+---

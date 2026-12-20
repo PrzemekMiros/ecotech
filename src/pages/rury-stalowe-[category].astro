@@ -3,6 +3,7 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 import SteelPipeFilters from '../components/SteelPipeFilters.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { pageUrl } from '../lib/structured-data';
+import { preservedPath } from '../lib/seo-migration.mjs';
 
 export const prerender = true;
 
@@ -73,7 +74,7 @@ const products = (await getCollection('steelPipeProducts'))
               <ul id="category-products-list" class="mt-6 divide-y divide-ink/10 border-y border-ink/10">
                 {products.map((product, index) => (
                   <li hidden={index >= 10}>
-                    <a href={`/${product.data.slug}/`} class="group grid items-center gap-2 px-4 py-4 transition-colors hover:bg-mist sm:grid-cols-[10rem_minmax(0,1fr)_auto] sm:gap-6 sm:px-5">
+                    <a href={preservedPath(`/${product.data.slug}/`)} class="group grid items-center gap-2 px-4 py-4 transition-colors hover:bg-mist sm:grid-cols-[10rem_minmax(0,1fr)_auto] sm:gap-6 sm:px-5">
                       <span class="text-xs font-bold uppercase tracking-[0.12em] text-accent-1">{product.data.specification ?? 'Rura stalowa'}</span>
                       <span class="text-base font-semibold leading-6 tracking-[-0.02em] text-[#142b3a] group-hover:text-accent-1">{product.data.title}</span>
                       <span class="hidden text-sm font-semibold text-accent-1 sm:inline">Szczegóły →</span>

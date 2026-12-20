@@ -10,3 +10,8 @@ dist/
 .sanity/
 sanity-dist/
 sanity-export/
+
+# Local migration downloads, screenshots and verification logs.
+/tmp/seo-*
+/tmp/legacy-*
+/tmp/audit-legacy.mjs

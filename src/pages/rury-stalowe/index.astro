@@ -6,6 +6,7 @@ import SteelPipesOverview from '../../components/SteelPipesOverview.astro';
 import SteelPipeFilters from '../../components/SteelPipeFilters.astro';
 import { readPipeFilters, matchesPipeFilters } from '../../lib/pipe-filters.mjs';
 import { itemListSchema } from '../../lib/structured-data';
+import { preservedPath } from '../../lib/seo-migration.mjs';
 
 const categories = (await getCollection('steelPipeCategories')).sort((a, b) => a.data.order - b.data.order);
 export const prerender = false;
@@ -37,7 +38,7 @@ if (hasFilters && results.length === 0) Astro.response.status = 404;
           <>
             <ul id="filtered-products" class="mt-5 divide-y divide-ink/10 border-y border-ink/10">
               {results.map(({ data }, index) => (
-                <li hidden={index >= 10}><a class="block px-4 py-4 font-semibold text-accent-1 hover:bg-mist focus-visible:outline-2" href={`/${data.slug}/`}>{data.title}</a></li>
+                <li hidden={index >= 10}><a class="block px-4 py-4 font-semibold text-accent-1 hover:bg-mist focus-visible:outline-2" href={preservedPath(`/${data.slug}/`)}>{data.title}</a></li>
               ))}
             </ul>
             {results.length > 10 && <button type="button" data-more-filtered aria-controls="filtered-products" class="mt-6 bg-accent-1 px-6 py-3 font-semibold text-white hover:bg-ink">Zobacz więcej</button>}

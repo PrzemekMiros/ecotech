@@ -26,17 +26,8 @@
   [headers.values]
     X-Robots-Tag = "noindex, follow"
 
-[[redirects]]
-  from = "/rury-stalowe/:category/:product/"
-  to = "/:product/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/rury-stalowe/:category/:product"
-  to = "/:product/"
-  status = 301
-  force = true
+# The migration middleware owns exact 301/410 decisions. Do not add broad
+# product redirects here: they can override the workbook's per-URL decisions.
 
 [[redirects]]
   from = "/uslugi/ciecie-plazmowe-cnc-wypalanie-blach-cnc/"

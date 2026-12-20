@@ -13,6 +13,7 @@
     "check:categories": "node scripts/check-categories.mjs",
     "check:articles": "node scripts/check-articles.mjs",
     "check:images": "node scripts/check-images.mjs",
+    "check:seo-migration": "node scripts/check-seo-migration.mjs",
     "start": "node ./dist/server/entry.mjs",
     "studio": "sanity dev",
     "studio:build": "sanity build sanity-dist",

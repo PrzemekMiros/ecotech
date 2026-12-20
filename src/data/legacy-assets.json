@@ -1,0 +1,2018 @@
+[
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/12/eco-tech-main-hero-compress.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/12/eco-tech-main-hero-compress.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/blocks/latest-posts/style.min.css",
+    "path": "/legacy-assets/wp-includes/blocks/latest-posts/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/7m1vf0tr/c4s7r.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/7m1vf0tr/c4s7r.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/7uag8fk8/c4s7r.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/7uag8fk8/c4s7r.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/woocommerce-products-filter/img/delete.png",
+    "path": "/legacy-assets/wp-content/plugins/woocommerce-products-filter/img/delete.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/147by6m8/c4s7v.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/147by6m8/c4s7v.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/mc2mi78t/c4s7r.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/mc2mi78t/c4s7r.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/2mqfc22q/c4s7r.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/2mqfc22q/c4s7r.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/lm3xdzzw/c4s7r.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/lm3xdzzw/c4s7r.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/07/banner-signature-compress.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/07/banner-signature-compress.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/1r09k03l/c4s7r.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/1r09k03l/c4s7r.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/e6i46r54/c4s7r.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/e6i46r54/c4s7r.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/d7c2c6s9/c4s7r.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/d7c2c6s9/c4s7r.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/1bb39lwc/c4s7r.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/1bb39lwc/c4s7r.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/kzof7hex/c4s7r.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/kzof7hex/c4s7r.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/98tu7pkh/c4s7r.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/98tu7pkh/c4s7r.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/m9hbxf7p/c4s7r.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/m9hbxf7p/c4s7r.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/themes/generatepress-child/ctc-style.css?ver=7.1.5",
+    "path": "/legacy-assets/wp-content/themes/generatepress-child/ctc-style.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/pressidium-cookie-consent/public/consent-mode.js?ver=e12e26152e9ebe6a26ba",
+    "path": "/legacy-assets/wp-content/plugins/pressidium-cookie-consent/public/consent-mode.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+    "path": "/legacy-assets/wp-includes/js/jquery/jquery.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+    "path": "/legacy-assets/wp-includes/js/jquery/jquery-migrate.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.1",
+    "path": "/legacy-assets/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.3.1",
+    "path": "/legacy-assets/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.3.1",
+    "path": "/legacy-assets/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/12/eco-tech-favicon-100x100.png",
+    "path": "/legacy-assets/wp-content/uploads/2022/12/eco-tech-favicon-100x100.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/12/eco-tech-favicon-200x200.png",
+    "path": "/legacy-assets/wp-content/uploads/2022/12/eco-tech-favicon-200x200.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/12/eco-tech-favicon-compress.png",
+    "path": "/legacy-assets/wp-content/uploads/2022/12/eco-tech-favicon-compress.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2023/10/Flag_of_the_United_Kingdom_3-2_aspect_ratio.svg_.png",
+    "path": "/legacy-assets/wp-content/uploads/2023/10/Flag_of_the_United_Kingdom_3-2_aspect_ratio.svg_.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2023/10/800px-Flag_of_Germany.svg_.png",
+    "path": "/legacy-assets/wp-content/uploads/2023/10/800px-Flag_of_Germany.svg_.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/11/EcoTech_Logo_white-compress-compress.png",
+    "path": "/legacy-assets/wp-content/uploads/2022/11/EcoTech_Logo_white-compress-compress.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2023/04/EcoTech_Logo_znak-compress.png",
+    "path": "/legacy-assets/wp-content/uploads/2023/04/EcoTech_Logo_znak-compress.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/10/Stalowe-rury-na-terenie-przemyslowym1-660x365.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/10/Stalowe-rury-na-terenie-przemyslowym1-660x365.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/gp-premium/menu-plus/functions/js/sticky.min.js?ver=2.5.6",
+    "path": "/legacy-assets/wp-content/plugins/gp-premium/menu-plus/functions/js/sticky.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/gp-premium/menu-plus/functions/js/offside.min.js?ver=2.5.6",
+    "path": "/legacy-assets/wp-content/plugins/gp-premium/menu-plus/functions/js/offside.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+    "path": "/legacy-assets/wp-includes/js/dist/hooks.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+    "path": "/legacy-assets/wp-includes/js/dist/i18n.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/turn-rank-math-faq-block-to-accordion/assets/js/RMFA-JS.min.js?ver=1.1.0",
+    "path": "/legacy-assets/wp-content/plugins/turn-rank-math-faq-block-to-accordion/assets/js/RMFA-JS.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/pressidium-cookie-consent/public/bundle.client.js?ver=a42c7610e2f07a53bd90",
+    "path": "/legacy-assets/wp-content/plugins/pressidium-cookie-consent/public/bundle.client.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/wp-whatsapp/assets/dist/js/njt-whatsapp.js?ver=3.8.2",
+    "path": "/legacy-assets/wp-content/plugins/wp-whatsapp/assets/dist/js/njt-whatsapp.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/wp-whatsapp/assets/img/whatsapp_logo.svg",
+    "path": "/legacy-assets/wp-content/plugins/wp-whatsapp/assets/img/whatsapp_logo.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/wp-whatsapp/assets/js/whatsapp-button.js?ver=3.8.2",
+    "path": "/legacy-assets/wp-content/plugins/wp-whatsapp/assets/js/whatsapp-button.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/themes/generatepress/assets/js/menu.min.js?ver=3.6.1",
+    "path": "/legacy-assets/wp-content/themes/generatepress/assets/js/menu.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/themes/generatepress/assets/js/back-to-top.min.js?ver=3.6.1",
+    "path": "/legacy-assets/wp-content/themes/generatepress/assets/js/back-to-top.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/easy-fancybox/vendor/purify.min.js?ver=7.1.5",
+    "path": "/legacy-assets/wp-content/plugins/easy-fancybox/vendor/purify.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/easy-fancybox/fancybox/2.2.0/jquery.fancybox.min.js?ver=7.1.5",
+    "path": "/legacy-assets/wp-content/plugins/easy-fancybox/fancybox/2.2.0/jquery.fancybox.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.3.1",
+    "path": "/legacy-assets/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.3.1",
+    "path": "/legacy-assets/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0",
+    "path": "/legacy-assets/wp-includes/js/dist/vendor/wp-polyfill.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/wp-whatsapp/assets/js/whatsapp-popup.js?ver=3.8.2",
+    "path": "/legacy-assets/wp-content/plugins/wp-whatsapp/assets/js/whatsapp-popup.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/woocommerce-products-filter/img/plus.svg",
+    "path": "/legacy-assets/wp-content/plugins/woocommerce-products-filter/img/plus.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/woocommerce-products-filter/img/minus.svg",
+    "path": "/legacy-assets/wp-content/plugins/woocommerce-products-filter/img/minus.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/woocommerce-products-filter/js/front_comprssd.js?ver=2.2.9.4",
+    "path": "/legacy-assets/wp-content/plugins/woocommerce-products-filter/js/front_comprssd.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2025/02/check.png",
+    "path": "/legacy-assets/wp-content/uploads/2025/02/check.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2023/08/Group-21-compress.png",
+    "path": "/legacy-assets/wp-content/uploads/2023/08/Group-21-compress.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/blocks/file/style.min.css",
+    "path": "/legacy-assets/wp-includes/blocks/file/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/blocks/heading/style.min.css",
+    "path": "/legacy-assets/wp-includes/blocks/heading/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/blocks/paragraph/style.min.css",
+    "path": "/legacy-assets/wp-includes/blocks/paragraph/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/blocks/columns/style.min.css",
+    "path": "/legacy-assets/wp-includes/blocks/columns/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/8ye60a98/c4s7v.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/8ye60a98/c4s7v.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/08/Certyfikat-ISO.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2026/08/Certyfikat-ISO.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2023/11/Certyfikat-ocena-procesu-spawalniczego.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2023/11/Certyfikat-ocena-procesu-spawalniczego.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2023/11/Certyfikat-zgodnosci-zakladowej-produkcji.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2023/11/Certyfikat-zgodnosci-zakladowej-produkcji.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2023/11/Eco-Tech-EN3834-EN.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2023/11/Eco-Tech-EN3834-EN.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2023/11/Eco-Tech-EN3834-DE.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2023/11/Eco-Tech-EN3834-DE.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/ZASWIADCZENIA-ECOTECH-O-ODBYCIU-SZKOLEN-2023-1.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/ZASWIADCZENIA-ECOTECH-O-ODBYCIU-SZKOLEN-2023-1.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/ZASWIADCZENIA-ECOTECH-O-ODBYCIU-SZKOLEN-2023-2.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/ZASWIADCZENIA-ECOTECH-O-ODBYCIU-SZKOLEN-2023-2.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/ZASWIADCZENIA-ECOTECH-O-ODBYCIU-SZKOLEN-2023-3.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/ZASWIADCZENIA-ECOTECH-O-ODBYCIU-SZKOLEN-2023-3.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/ZASWIADCZENIA-HUTA-POKOJ-MATEUSZ-SZYMON-KRZYSZTOF-TOMASZ-SIKORA-2.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/ZASWIADCZENIA-HUTA-POKOJ-MATEUSZ-SZYMON-KRZYSZTOF-TOMASZ-SIKORA-2.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/ZASWIADCZENIA-HUTA-POKOJ-MATEUSZ-SZYMON-KRZYSZTOF-TOMASZ-SIKORA-3.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/ZASWIADCZENIA-HUTA-POKOJ-MATEUSZ-SZYMON-KRZYSZTOF-TOMASZ-SIKORA-3.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/ZASWIADCZENIA-HUTA-POKOJ-MATEUSZ-SZYMON-KRZYSZTOF-TOMASZ-SIKORA-4.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/ZASWIADCZENIA-HUTA-POKOJ-MATEUSZ-SZYMON-KRZYSZTOF-TOMASZ-SIKORA-4.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/ZASWIADCZENIA-HUTA-POKOJ-MATEUSZ-SZYMON-KRZYSZTOF-TOMASZ-SIKORA-1.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/ZASWIADCZENIA-HUTA-POKOJ-MATEUSZ-SZYMON-KRZYSZTOF-TOMASZ-SIKORA-1.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Anna-Wiwiorowska.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Anna-Wiwiorowska.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Justyna-Jurek.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Justyna-Jurek.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Krzysztof-Sluzek.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Krzysztof-Sluzek.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Marlena-Sienkiewicz.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Marlena-Sienkiewicz.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Mateusz-Wiewiorowski.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Mateusz-Wiewiorowski.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Szymon-Wiewiorowski.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Szymon-Wiewiorowski.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Tomasz-Polak.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Tomasz-Polak.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Tomasz-Sikora.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-22-24.07.2024-AKADEMIA-HR-PRZYGOTOWANIE-ORGANIZACJI-DO-WYZWAN-RYNKU-PRACY-2024-Tomasz-Sikora.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-1.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-1.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-2.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-2.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-3.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-3.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-4.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-4.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-5.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-5.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-6.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-6.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-7.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-7.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-8.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-8.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-9.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-23.11.2023-WYKORZYSTANIE-DRONOW-W-BUDOWNICTWIE-2023-9.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/CERTYFIKATY-FRR-ANETA.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/CERTYFIKATY-FRR-ANETA.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/CERTYFIKATY-FRR-MARLENA.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/CERTYFIKATY-FRR-MARLENA.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Tomasz-Polak.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Tomasz-Polak.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Aleksandra-Pasik.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Aleksandra-Pasik.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Justyna-Jurek.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Justyna-Jurek.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Kamil-Owczarek.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Kamil-Owczarek.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Krzysztof-Sluzek.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Krzysztof-Sluzek.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Mateusz-Wiewiorowski.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Mateusz-Wiewiorowski.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Michal-Pilarczyk.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Michal-Pilarczyk.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Patryk-Ciacka.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Patryk-Ciacka.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Szymon-Wiewiorowski.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Szymon-Wiewiorowski.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Tomasz-Sikora.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-17-21.11.2023-SZKOLENIE-WYKORZYSTANIE-NAJNOWSZYCH-TECHNOLOGII-IT-W-BUDOWNICTWIE-2023-Tomasz-Sikora.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Aleksandra-Pasik.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Aleksandra-Pasik.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Justyna-Jurek.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Justyna-Jurek.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Kamil-Owczarek.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Kamil-Owczarek.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Krzysztof-Sluzek.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Krzysztof-Sluzek.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Mateusz-Wiewiorowski.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Mateusz-Wiewiorowski.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Michal-Pilarczyk.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Michal-Pilarczyk.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Patryk-Ciacka.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Patryk-Ciacka.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Szymon-Wiewiorowski.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Szymon-Wiewiorowski.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Tomasz-Polak.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Tomasz-Polak.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Tomasz-Sikora.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2024/10/zaswiadczenia-8-16.11.2023-PLANOWANIE-I-WDRAZANIE-DZIALAN-ZAPOBIEGAJACYCH-ZAGROZENIOM-BEZPIECZENSTWA-I-ZDROWIA-NA-BUDOWIE-2023-Tomasz-Sikora.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=6a43cba92ed701f32cd9",
+    "path": "/legacy-assets/wp-includes/js/dist/script-modules/interactivity/index.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/js/dist/script-modules/block-library/file/view.min.js?ver=a9114a756e418400594c",
+    "path": "/legacy-assets/wp-includes/js/dist/script-modules/block-library/file/view.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/10/Stalowa-rura-na-projekcie-technicznym1.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/10/Stalowa-rura-na-projekcie-technicznym1.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/blocks/list/style.min.css",
+    "path": "/legacy-assets/wp-includes/blocks/list/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/blocks/table/style.min.css",
+    "path": "/legacy-assets/wp-includes/blocks/table/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/ernxqf0/c4sds.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/ernxqf0/c4sds.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/dqqukytj/c4sds.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/dqqukytj/c4sds.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/12/Industrial-Pipe-Warehouse-Operations1-290x170.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/12/Industrial-Pipe-Warehouse-Operations1-290x170.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/11/Fabryka-stalowych-rur-w-blekitnej-mgle1-290x170.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/11/Fabryka-stalowych-rur-w-blekitnej-mgle1-290x170.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/10/Stalowe-rury-na-terenie-przemyslowym1-290x170.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/10/Stalowe-rury-na-terenie-przemyslowym1-290x170.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/10/Badanie-wytrzymalosci-stalowych-rur1-290x170.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/10/Badanie-wytrzymalosci-stalowych-rur1-290x170.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/06/stre-normy-vs-nowe-290x170.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/06/stre-normy-vs-nowe-290x170.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/04/Majdan1-290x170.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/04/Majdan1-290x170.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/06/ceny-stali-290x170.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/06/ceny-stali-290x170.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/rodzaje-compress-290x170.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/rodzaje-compress-290x170.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/Spawanie-zamkow-do-rur-stalowych-_-Pale-Combiwall-_-Spawanie-rur-stalowych-_-Pale-stalowe-_-Rury-stalowe-_-Grodzice-stalowe-z-rurami-Eco-Tech-Sp.-z-o.o.-840x480-1-compress-290x170.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/Spawanie-zamkow-do-rur-stalowych-_-Pale-Combiwall-_-Spawanie-rur-stalowych-_-Pale-stalowe-_-Rury-stalowe-_-Grodzice-stalowe-z-rurami-Eco-Tech-Sp.-z-o.o.-840x480-1-compress-290x170.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2023/03/PHOTO-2023-03-20-22-34-281-compress-290x170.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2023/03/PHOTO-2023-03-20-22-34-281-compress-290x170.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/easy-accordion-free/public/assets/js/collapse.min.js?ver=3.2.2",
+    "path": "/legacy-assets/wp-content/plugins/easy-accordion-free/public/assets/js/collapse.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/easy-accordion-free/public/assets/js/script.js?ver=3.2.2",
+    "path": "/legacy-assets/wp-content/plugins/easy-accordion-free/public/assets/js/script.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_2-1-compress.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_2-1-compress.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/07/EcoTech_katalog_PL_2026.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2026/07/EcoTech_katalog_PL_2026.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/07/EcoTech_katalog_2026_EN.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2026/07/EcoTech_katalog_2026_EN.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2023/08/EcoTech_Logo_white_r.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2023/08/EcoTech_Logo_white_r.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2023/02/eco-tech-o-firmie2-620x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2023/02/eco-tech-o-firmie2-620x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-includes/css/dist/block-library/style.min.css?ver=6.4.1",
+    "path": "/legacy-assets/en/wp-includes/css/dist/block-library/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/cache/autoptimize/autoptimize_single_3fd2afa98866679439097f4ab102fe0a.php?ver=5.9",
+    "path": "/legacy-assets/en/wp-content/cache/autoptimize/autoptimize_single_3fd2afa98866679439097f4ab102fe0a.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/turn-rank-math-faq-block-to-accordion/assets/css/style.min.css?ver=1.1.0",
+    "path": "/legacy-assets/en/wp-content/plugins/turn-rank-math-faq-block-to-accordion/assets/css/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/themes/generatepress/assets/css/components/widget-areas.min.css?ver=3.3.1",
+    "path": "/legacy-assets/en/wp-content/themes/generatepress/assets/css/components/widget-areas.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/themes/generatepress/assets/css/main.min.css?ver=3.3.1",
+    "path": "/legacy-assets/en/wp-content/themes/generatepress/assets/css/main.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/generatepress/style.min.css?ver=1779112851",
+    "path": "/legacy-assets/en/wp-content/uploads/generatepress/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/cache/autoptimize/autoptimize_single_eba51e7ca5e1155f7a4663d268778daf.php?ver=1745851630",
+    "path": "/legacy-assets/en/wp-content/cache/autoptimize/autoptimize_single_eba51e7ca5e1155f7a4663d268778daf.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/cache/autoptimize/autoptimize_single_70954ea8b16799b7289fd28fdad6a799.php?ver=1797264238",
+    "path": "/legacy-assets/en/wp-content/cache/autoptimize/autoptimize_single_70954ea8b16799b7289fd28fdad6a799.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/gp-premium/blog/functions/css/columns.min.css?ver=2.1.2",
+    "path": "/legacy-assets/en/wp-content/plugins/gp-premium/blog/functions/css/columns.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/gp-premium/secondary-nav/functions/css/main.min.css?ver=2.1.2",
+    "path": "/legacy-assets/en/wp-content/plugins/gp-premium/secondary-nav/functions/css/main.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/gp-premium/secondary-nav/functions/css/main-mobile.min.css?ver=2.1.2",
+    "path": "/legacy-assets/en/wp-content/plugins/gp-premium/secondary-nav/functions/css/main-mobile.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/gp-premium/menu-plus/functions/css/navigation-branding-flex.min.css?ver=2.1.2",
+    "path": "/legacy-assets/en/wp-content/plugins/gp-premium/menu-plus/functions/css/navigation-branding-flex.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/themes/generatepress-child/ctc-style.css?ver=6.4.1",
+    "path": "/legacy-assets/en/wp-content/themes/generatepress-child/ctc-style.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+    "path": "/legacy-assets/en/wp-includes/js/jquery/jquery.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+    "path": "/legacy-assets/en/wp-includes/js/jquery/jquery-migrate.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2021/04/eco-tech-favicon-compress-100x100.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2021/04/eco-tech-favicon-compress-100x100.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2021/04/eco-tech-favicon-compress-200x200.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2021/04/eco-tech-favicon-compress-200x200.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2021/04/eco-tech-favicon-compress.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2021/04/eco-tech-favicon-compress.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2023/11/Flag_of_Poland.svg_.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2023/11/Flag_of_Poland.svg_.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2023/11/800px-Flag_of_Germany.svg_.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2023/11/800px-Flag_of_Germany.svg_.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2021/04/EcoTech_Logo-compress.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2021/04/EcoTech_Logo-compress.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2023/02/eco-tech-o-firmie2-620x480-1-360x279.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2023/02/eco-tech-o-firmie2-620x480-1-360x279.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2023/02/eco-tech-o-firmie2-620x480-1-200x155.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2023/02/eco-tech-o-firmie2-620x480-1-200x155.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-wzdluznym.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-wzdluznym.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-wzdluznym-360x240.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-wzdluznym-360x240.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-wzdluznym-200x133.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-wzdluznym-200x133.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-spiralnym.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-spiralnym.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-spiralnym-360x240.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-spiralnym-360x240.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-spiralnym-200x134.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-spiralnym-200x134.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-bez-szwu.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-bez-szwu.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-bez-szwu-360x241.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-bez-szwu-360x241.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-bez-szwu-200x134.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-bez-szwu-200x134.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-360x240.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-360x240.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-200x133.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-200x133.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-dwudzielne-na-samochodzie.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-dwudzielne-na-samochodzie.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-zwijane-z-blachy.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-zwijane-z-blachy.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-zwijane-z-blachy-200x134.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-zwijane-z-blachy-200x134.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/10/quality-medal-svgrepo-com.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/10/quality-medal-svgrepo-com.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/10/business-person-silhouette-wearing-tie-svgrepo-com.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/10/business-person-silhouette-wearing-tie-svgrepo-com.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/10/paper-svgrepo-com.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/10/paper-svgrepo-com.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/10/misja-i-priorytety-505x480.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/10/misja-i-priorytety-505x480.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/10/co-nas-wyroznia-505x480.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/10/co-nas-wyroznia-505x480.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2023/09/thumbimage-1.png",
+    "path": "/legacy-assets/wp-content/uploads/2023/09/thumbimage-1.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/logos.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/logos.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/logos-1536x461.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/logos-1536x461.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/logos-2048x614.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/logos-2048x614.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/logos-360x108.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/logos-360x108.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/logos-200x60.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/logos-200x60.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/loga-mobile.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/loga-mobile.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/loga-mobile-360x441.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/loga-mobile-360x441.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/loga-mobile-200x245.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/loga-mobile-200x245.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/carousel-block/blocks/vendor/slick/slick.min.css?ver=2.0.1",
+    "path": "/legacy-assets/en/wp-content/plugins/carousel-block/blocks/vendor/slick/slick.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/gp-premium/menu-plus/functions/js/sticky.min.js?ver=2.1.2",
+    "path": "/legacy-assets/en/wp-content/plugins/gp-premium/menu-plus/functions/js/sticky.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/turn-rank-math-faq-block-to-accordion/assets/js/RMFA-JS.min.js?ver=1.1.0",
+    "path": "/legacy-assets/en/wp-content/plugins/turn-rank-math-faq-block-to-accordion/assets/js/RMFA-JS.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=8.6.1",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=8.6.1",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/themes/generatepress/assets/js/menu.min.js?ver=3.3.1",
+    "path": "/legacy-assets/en/wp-content/themes/generatepress/assets/js/menu.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/themes/generatepress/assets/js/back-to-top.min.js?ver=3.3.1",
+    "path": "/legacy-assets/en/wp-content/themes/generatepress/assets/js/back-to-top.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/carousel-block/blocks/vendor/slick/slick.min.js?ver=2.0.1",
+    "path": "/legacy-assets/en/wp-content/plugins/carousel-block/blocks/vendor/slick/slick.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/cache/autoptimize/autoptimize_single_c462909d0476bad08625880511916764.php?ver=2.0.1",
+    "path": "/legacy-assets/en/wp-content/cache/autoptimize/autoptimize_single_c462909d0476bad08625880511916764.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/eco-tech-rury-stalowe1111.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/eco-tech-rury-stalowe1111.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/cache/autoptimize/autoptimize_single_279a41fe094a1c0ff59f6d84dc6ec0d2.php?ver=8.6.1",
+    "path": "/legacy-assets/en/wp-content/cache/autoptimize/autoptimize_single_279a41fe094a1c0ff59f6d84dc6ec0d2.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/cache/autoptimize/autoptimize_single_29ed0396622780590223cd919f310dd7.php?ver=8.6.1",
+    "path": "/legacy-assets/en/wp-content/cache/autoptimize/autoptimize_single_29ed0396622780590223cd919f310dd7.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/cache/autoptimize/autoptimize_single_b9fc5b4f72501ef8bbdeb442018c81f7.php?ver=8.6.1",
+    "path": "/legacy-assets/en/wp-content/cache/autoptimize/autoptimize_single_b9fc5b4f72501ef8bbdeb442018c81f7.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/wp-show-posts/css/wp-show-posts-min.css?ver=1.1.6",
+    "path": "/legacy-assets/en/wp-content/plugins/wp-show-posts/css/wp-show-posts-min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/easy-fancybox/fancybox/1.5.4/jquery.fancybox.min.css?ver=6.4.1",
+    "path": "/legacy-assets/en/wp-content/plugins/easy-fancybox/fancybox/1.5.4/jquery.fancybox.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/gp-premium/blog/functions/css/style.min.css?ver=2.1.2",
+    "path": "/legacy-assets/en/wp-content/plugins/gp-premium/blog/functions/css/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/gp-premium/woocommerce/functions/css/woocommerce.min.css?ver=2.1.2",
+    "path": "/legacy-assets/en/wp-content/plugins/gp-premium/woocommerce/functions/css/woocommerce.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/gp-premium/woocommerce/functions/css/woocommerce-mobile.min.css?ver=2.1.2",
+    "path": "/legacy-assets/en/wp-content/plugins/gp-premium/woocommerce/functions/css/woocommerce-mobile.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.8.6.1",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.8.6.1",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=8.6.1",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_2-1-767x480.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_2-1-767x480.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_1-1-767x480.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_1-1-767x480.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/podpory-mostowe-840x480-1.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/podpory-mostowe-840x480-1.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/podpory-mostowe-840x480-1-360x206.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/podpory-mostowe-840x480-1-360x206.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/podpory-mostowe-840x480-1-200x114.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/podpory-mostowe-840x480-1-200x114.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/easy-fancybox/vendor/purify.min.js?ver=6.4.1",
+    "path": "/legacy-assets/en/wp-content/plugins/easy-fancybox/vendor/purify.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/easy-fancybox/fancybox/1.5.4/jquery.fancybox.min.js?ver=6.4.1",
+    "path": "/legacy-assets/en/wp-content/plugins/easy-fancybox/fancybox/1.5.4/jquery.fancybox.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-includes/js/dist/vendor/wp-polyfill-inert.min.js?ver=3.1.2",
+    "path": "/legacy-assets/en/wp-includes/js/dist/vendor/wp-polyfill-inert.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-includes/js/dist/vendor/regenerator-runtime.min.js?ver=0.14.0",
+    "path": "/legacy-assets/en/wp-includes/js/dist/vendor/regenerator-runtime.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0",
+    "path": "/legacy-assets/en/wp-includes/js/dist/vendor/wp-polyfill.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_2-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_2-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_1-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_1-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2021/08/rodzaje3.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2021/08/rodzaje3.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2026/06/stre-normy-vs-nowe-290x170.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2026/06/stre-normy-vs-nowe-290x170.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2026/06/ceny-stali-290x170.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2026/06/ceny-stali-290x170.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/05/glowne1-1-290x170.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/05/glowne1-1-290x170.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/05/rury-stalowe-spawanie-290x170.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/05/rury-stalowe-spawanie-290x170.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2021/08/hydrostation-rhodopi-mountains-bulgaria-1-290x170.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2021/08/hydrostation-rhodopi-mountains-bulgaria-1-290x170.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2021/04/rury-stalowe-2-290x170.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2021/04/rury-stalowe-2-290x170.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-wzdluznym_1-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-wzdluznym_1-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2023/11/Eco-Tech-EN3834-EN.pdf",
+    "path": "/legacy-assets/en/wp-content/uploads/2023/11/Eco-Tech-EN3834-EN.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-includes/js/dist/interactivity.min.js?ver=6.4.1",
+    "path": "/legacy-assets/en/wp-includes/js/dist/interactivity.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-includes/blocks/file/view.min.js?ver=8a0237493a27c0d781aa",
+    "path": "/legacy-assets/en/wp-includes/blocks/file/view.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/business-customer-service-support.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/business-customer-service-support.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/cache/autoptimize/autoptimize_single_d28785e6fe7422b887328ff94cf8d415.php?ver=1779274075",
+    "path": "/legacy-assets/en/wp-content/cache/autoptimize/autoptimize_single_d28785e6fe7422b887328ff94cf8d415.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2026/07/EcoTech_katalog_2026_EN.pdf",
+    "path": "/legacy-assets/en/wp-content/uploads/2026/07/EcoTech_katalog_2026_EN.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/cache/autoptimize/autoptimize_single_11739292e4ce00a5e6d3cd490e926c5f.php?ver=1796152622",
+    "path": "/legacy-assets/en/wp-content/cache/autoptimize/autoptimize_single_11739292e4ce00a5e6d3cd490e926c5f.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2026/12/EcoTech_GTCS_09-2026_EN.pdf",
+    "path": "/legacy-assets/en/wp-content/uploads/2026/12/EcoTech_GTCS_09-2026_EN.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/css/photoswipe/photoswipe.min.css?ver=8.6.1",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/css/photoswipe/photoswipe.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.min.css?ver=8.6.1",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/themes/generatepress/assets/css/components/comments.min.css?ver=3.3.1",
+    "path": "/legacy-assets/en/wp-content/themes/generatepress/assets/css/components/comments.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/js/zoom/jquery.zoom.min.js?ver=1.7.21-wc.8.6.1",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/js/zoom/jquery.zoom.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/js/flexslider/jquery.flexslider.min.js?ver=2.7.2-wc.8.6.1",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/js/flexslider/jquery.flexslider.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe.min.js?ver=4.1.1-wc.8.6.1",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe-ui-default.min.js?ver=4.1.1-wc.8.6.1",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe-ui-default.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/js/frontend/single-product.min.js?ver=8.6.1",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/js/frontend/single-product.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-includes/js/comment-reply.min.js?ver=6.4.1",
+    "path": "/legacy-assets/en/wp-includes/js/comment-reply.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2021/04/rura-stalowa.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2021/04/rura-stalowa.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/gp-premium/blog/functions/js/infinite-scroll.pkgd.min.js?ver=3.0.6",
+    "path": "/legacy-assets/en/wp-content/plugins/gp-premium/blog/functions/js/infinite-scroll.pkgd.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/gp-premium/blog/functions/js/scripts.min.js?ver=2.1.2",
+    "path": "/legacy-assets/en/wp-content/plugins/gp-premium/blog/functions/js/scripts.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/izolowanie-rur-stalowych-2.jpeg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/izolowanie-rur-stalowych-2.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/izolowanie-rur-stalowych-2-660x365.jpeg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/izolowanie-rur-stalowych-2-660x365.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/rury-stalowe.png",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/rury-stalowe.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/rury-stalowe-660x365.png",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/rury-stalowe-660x365.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2021/04/rury-stalowe-2.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2021/04/rury-stalowe-2.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2021/08/rodzaje3-290x170.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2021/08/rodzaje3-290x170.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2026/06/stre-normy-vs-nowe-660x365.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2026/06/stre-normy-vs-nowe-660x365.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2026/06/ceny-stali-660x365.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2026/06/ceny-stali-660x365.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/05/glowne1-1-660x365.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/05/glowne1-1-660x365.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/05/rury-stalowe-spawanie-660x365.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/05/rury-stalowe-spawanie-660x365.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2021/08/hydrostation-rhodopi-mountains-bulgaria-1-660x365.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2021/08/hydrostation-rhodopi-mountains-bulgaria-1-660x365.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2021/08/rodzaje3-660x365.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2021/08/rodzaje3-660x365.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2021/04/rury-stalowe-2-660x365.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2021/04/rury-stalowe-2-660x365.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/05/rury-stalowe-spawanie.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/05/rury-stalowe-spawanie.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Spawanie-zamkow-do-rur-stalowych-_-Pale-Combiwall-_-Spawanie-rur-stalowych-_-Pale-stalowe-_-Rury-stalowe-_-Grodzice-stalowe-z-rurami-Eco-Tech-Sp.-z-o.o.-.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Spawanie-zamkow-do-rur-stalowych-_-Pale-Combiwall-_-Spawanie-rur-stalowych-_-Pale-stalowe-_-Rury-stalowe-_-Grodzice-stalowe-z-rurami-Eco-Tech-Sp.-z-o.o.-.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Spawanie-zamkow-do-rur-stalowych-_-Pale-Combiwall-_-Spawanie-rur-stalowych-_-Pale-stalowe-_-Rury-stalowe-_-Grodzice-stalowe-z-rurami-Eco-Tech-Sp.-z-o.o.-840x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Spawanie-zamkow-do-rur-stalowych-_-Pale-Combiwall-_-Spawanie-rur-stalowych-_-Pale-stalowe-_-Rury-stalowe-_-Grodzice-stalowe-z-rurami-Eco-Tech-Sp.-z-o.o.-840x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Spawanie-zamkow-do-rur-stalowych-_-Pale-Combiwall-_-Spawanie-rur-stalowych-_-Pale-stalowe-_-Rury-stalowe-_-Grodzice-stalowe-z-rurami-Eco-Tech-Sp.-z-o.o.-840x480-1-360x206.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Spawanie-zamkow-do-rur-stalowych-_-Pale-Combiwall-_-Spawanie-rur-stalowych-_-Pale-stalowe-_-Rury-stalowe-_-Grodzice-stalowe-z-rurami-Eco-Tech-Sp.-z-o.o.-840x480-1-360x206.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Spawanie-zamkow-do-rur-stalowych-_-Pale-Combiwall-_-Spawanie-rur-stalowych-_-Pale-stalowe-_-Rury-stalowe-_-Grodzice-stalowe-z-rurami-Eco-Tech-Sp.-z-o.o.-840x480-1-200x114.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Spawanie-zamkow-do-rur-stalowych-_-Pale-Combiwall-_-Spawanie-rur-stalowych-_-Pale-stalowe-_-Rury-stalowe-_-Grodzice-stalowe-z-rurami-Eco-Tech-Sp.-z-o.o.-840x480-1-200x114.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/COMBIWALL-Palscianki-rurowe-scaled-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/COMBIWALL-Palscianki-rurowe-scaled-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/COMBIWALL-Palscianki-rurowe-scaled-1-1536x699.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/COMBIWALL-Palscianki-rurowe-scaled-1-1536x699.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/COMBIWALL-Palscianki-rurowe-scaled-1-360x164.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/COMBIWALL-Palscianki-rurowe-scaled-1-360x164.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/COMBIWALL-Palscianki-rurowe-scaled-1-200x91.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/COMBIWALL-Palscianki-rurowe-scaled-1-200x91.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Pale-stalowe111134.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Pale-stalowe111134.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Pale-stalowe111134-360x190.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Pale-stalowe111134-360x190.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Pale-stalowe111134-200x106.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Pale-stalowe111134-200x106.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Pale-rurowe-Pale-stalowe-scaled-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Pale-rurowe-Pale-stalowe-scaled-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Pale-rurowe-Pale-stalowe-scaled-1-1536x699.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Pale-rurowe-Pale-stalowe-scaled-1-1536x699.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Pale-rurowe-Pale-stalowe-scaled-1-360x164.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Pale-rurowe-Pale-stalowe-scaled-1-360x164.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Pale-rurowe-Pale-stalowe-scaled-1-200x91.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Pale-rurowe-Pale-stalowe-scaled-1-200x91.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych-13-840x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych-13-840x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych-13-840x480-1-360x206.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych-13-840x480-1-360x206.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych-13-840x480-1-200x114.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych-13-840x480-1-200x114.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych-8.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych-8.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych-8-360x240.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych-8-360x240.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych-8-200x134.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Rozparcia-do-scian-szczelinowych-8-200x134.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Rozpory-rurowe-Rozparcia-rurowe-.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Rozpory-rurowe-Rozparcia-rurowe-.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Rozpory-rurowe-Rozparcia-rurowe--1536x699.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Rozpory-rurowe-Rozparcia-rurowe--1536x699.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Rozpory-rurowe-Rozparcia-rurowe--360x164.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Rozpory-rurowe-Rozparcia-rurowe--360x164.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Rozpory-rurowe-Rozparcia-rurowe--200x91.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Rozpory-rurowe-Rozparcia-rurowe--200x91.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/klatki-mostowe-840x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/klatki-mostowe-840x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/klatki-mostowe-840x480-1-360x206.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/klatki-mostowe-840x480-1-360x206.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/klatki-mostowe-840x480-1-200x114.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/klatki-mostowe-840x480-1-200x114.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-Warszawa-840x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-Warszawa-840x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-Warszawa-840x480-1-360x206.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-Warszawa-840x480-1-360x206.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-Warszawa-840x480-1-200x114.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-Warszawa-840x480-1-200x114.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-800x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-800x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-800x480-1-360x216.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-800x480-1-360x216.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-800x480-1-200x120.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Klatki-mostowe-_-Podpory-mostowe-_-Podparcia-rurowe-_-Podporcia-rurowe-_-Klatki-wykonane-z-Rur-stalowych-_-Rury-stalowe-_-Eco-Tech-Sp.-zo.o.-800x480-1-200x120.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Podpory-mostowe-klatkowe-.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Podpory-mostowe-klatkowe-.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Podpory-mostowe-klatkowe--1536x699.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Podpory-mostowe-klatkowe--1536x699.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Podpory-mostowe-klatkowe--360x164.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Podpory-mostowe-klatkowe--360x164.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Podpory-mostowe-klatkowe--200x91.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Podpory-mostowe-klatkowe--200x91.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-3.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-3.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/produkcja-kominow-stalowych-840x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/produkcja-kominow-stalowych-840x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/produkcja-kominow-stalowych-840x480-1-360x206.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/produkcja-kominow-stalowych-840x480-1-360x206.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/produkcja-kominow-stalowych-840x480-1-200x114.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/produkcja-kominow-stalowych-840x480-1-200x114.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/produkcja-kominow-stalowych-2-840x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/produkcja-kominow-stalowych-2-840x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/produkcja-kominow-stalowych-2-840x480-1-360x206.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/produkcja-kominow-stalowych-2-840x480-1-360x206.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/produkcja-kominow-stalowych-2-840x480-1-200x114.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/produkcja-kominow-stalowych-2-840x480-1-200x114.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-2-840x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-2-840x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-2-840x480-1-360x206.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-2-840x480-1-360x206.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-2-840x480-1-200x114.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-2-840x480-1-200x114.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-6-840x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-6-840x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-6-840x480-1-360x206.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-6-840x480-1-360x206.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-6-840x480-1-200x114.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/kominy-stalowe-przemyslowe-6-840x480-1-200x114.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Komin-stalowy-scaled-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Komin-stalowy-scaled-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Komin-stalowy-scaled-1-1536x699.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Komin-stalowy-scaled-1-1536x699.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Komin-stalowy-scaled-1-360x164.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Komin-stalowy-scaled-1-360x164.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Komin-stalowy-scaled-1-200x91.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Komin-stalowy-scaled-1-200x91.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/kolnierze-rurowe-3.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/kolnierze-rurowe-3.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Kolnierze-stalowe-scaled-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Kolnierze-stalowe-scaled-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Kolnierze-stalowe-scaled-1-1536x699.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Kolnierze-stalowe-scaled-1-1536x699.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Kolnierze-stalowe-scaled-1-360x164.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Kolnierze-stalowe-scaled-1-360x164.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Kolnierze-stalowe-scaled-1-200x91.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Kolnierze-stalowe-scaled-1-200x91.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/kolana-luki-segmentowe.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/kolana-luki-segmentowe.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Kolana-stalowe-840x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Kolana-stalowe-840x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Kolana-stalowe-840x480-1-360x206.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Kolana-stalowe-840x480-1-360x206.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Kolana-stalowe-840x480-1-200x114.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Kolana-stalowe-840x480-1-200x114.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/kolano.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/kolano.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/kolano-360x241.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/kolano-360x241.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/kolano-200x134.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/kolano-200x134.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Kolana-segmentowe-stalowe-scaled-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Kolana-segmentowe-stalowe-scaled-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Kolana-segmentowe-stalowe-scaled-1-1536x699.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Kolana-segmentowe-stalowe-scaled-1-1536x699.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Kolana-segmentowe-stalowe-scaled-1-360x164.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Kolana-segmentowe-stalowe-scaled-1-360x164.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Kolana-segmentowe-stalowe-scaled-1-200x91.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Kolana-segmentowe-stalowe-scaled-1-200x91.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-ecotech.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-ecotech.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-840x480-1.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-840x480-1.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-840x480-1-360x206.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-840x480-1-360x206.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-840x480-1-200x114.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-840x480-1-200x114.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-ecotech-group-840x480-1.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-ecotech-group-840x480-1.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-ecotech-group-840x480-1-360x206.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-ecotech-group-840x480-1-360x206.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-ecotech-group-840x480-1-200x114.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/produkcja-zbiornikow-stalowych-ecotech-group-840x480-1-200x114.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/ecotech-group-silosy_galeria-2-767x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/ecotech-group-silosy_galeria-2-767x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/ecotech-group-silosy_galeria-2-767x480-1-360x225.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/ecotech-group-silosy_galeria-2-767x480-1-360x225.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/ecotech-group-silosy_galeria-2-767x480-1-200x125.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/ecotech-group-silosy_galeria-2-767x480-1-200x125.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/ecotech-group-zbiorniki-stalowe_3-767x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/ecotech-group-zbiorniki-stalowe_3-767x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/ecotech-group-zbiorniki-stalowe_3-767x480-1-360x225.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/ecotech-group-zbiorniki-stalowe_3-767x480-1-360x225.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/ecotech-group-zbiorniki-stalowe_3-767x480-1-200x125.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/ecotech-group-zbiorniki-stalowe_3-767x480-1-200x125.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-zwijane-z-blachy-840x480-1.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-zwijane-z-blachy-840x480-1.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/ecotech-group-zwijanie-rur-walcowanie-blach-galeria_3-1-e1630363946522-767x480.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/ecotech-group-zwijanie-rur-walcowanie-blach-galeria_3-1-e1630363946522-767x480.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-zwijane-z-blachy-840x480-1-360x206.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-zwijane-z-blachy-840x480-1-360x206.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-zwijane-z-blachy-840x480-1-200x114.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-zwijane-z-blachy-840x480-1-200x114.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/ecotech-group-zwijanie-rur-walcowanie-blach-galeria_3-1-e1630363946522.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/ecotech-group-zwijanie-rur-walcowanie-blach-galeria_3-1-e1630363946522.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/plozy-dystansowe.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/plozy-dystansowe.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Ploza-wielorurowa-stalowa-o-regulowanej-wysokosci.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Ploza-wielorurowa-stalowa-o-regulowanej-wysokosci.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Ploza-wielorurowa-stalowa-o-regulowanej-wysokosci-360x164.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Ploza-wielorurowa-stalowa-o-regulowanej-wysokosci-360x164.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Ploza-wielorurowa-stalowa-o-regulowanej-wysokosci-200x91.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Ploza-wielorurowa-stalowa-o-regulowanej-wysokosci-200x91.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Ploza-wielorurowa-stalowa-Ploza-prowadzaca-1536x699-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Ploza-wielorurowa-stalowa-Ploza-prowadzaca-1536x699-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Ploza-wielorurowa-stalowa-Ploza-prowadzaca-1536x699-1-360x164.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Ploza-wielorurowa-stalowa-Ploza-prowadzaca-1536x699-1-360x164.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Ploza-wielorurowa-stalowa-Ploza-prowadzaca-1536x699-1-200x91.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Ploza-wielorurowa-stalowa-Ploza-prowadzaca-1536x699-1-200x91.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Ploza-prowadzaca-stalowa-1536x699-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Ploza-prowadzaca-stalowa-1536x699-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Ploza-prowadzaca-stalowa-1536x699-1-360x164.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Ploza-prowadzaca-stalowa-1536x699-1-360x164.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/Ploza-prowadzaca-stalowa-1536x699-1-200x91.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/Ploza-prowadzaca-stalowa-1536x699-1-200x91.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PLOZY-1536x699-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PLOZY-1536x699-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PLOZY-1536x699-1-360x164.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PLOZY-1536x699-1-360x164.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PLOZY-1536x699-1-200x91.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PLOZY-1536x699-1-200x91.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/10/rury-stalowe-dwudzielne.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/10/rury-stalowe-dwudzielne.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/10/rury-stalowe-dwudzielne-100x100.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/10/rury-stalowe-dwudzielne-100x100.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/10/rury-stalowe-dwudzielne-200x223.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/10/rury-stalowe-dwudzielne-200x223.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/10/rury-stalowe-dwudzielne-360x401.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/10/rury-stalowe-dwudzielne-360x401.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/rury-stalowe-bez-szwu.jpeg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/rury-stalowe-bez-szwu.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-2.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-2.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/rury-stalowe-bez-szwu.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/rury-stalowe-bez-szwu.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/montaz-rur-stalowych-dwudzielnych-840x480.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/montaz-rur-stalowych-dwudzielnych-840x480.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/montaz-rur-stalowych-dwudzielnych.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/montaz-rur-stalowych-dwudzielnych.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-2-840x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-2-840x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-2-840x480-1-360x206.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-2-840x480-1-360x206.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-2-840x480-1-200x114.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-2-840x480-1-200x114.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-4-768x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-4-768x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-4-768x480-1-360x225.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-4-768x480-1-360x225.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-4-768x480-1-200x125.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-4-768x480-1-200x125.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-768x480.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-768x480.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-003-768x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-003-768x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-003-768x480-1-360x225.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-003-768x480-1-360x225.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-003-768x480-1-200x125.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-003-768x480-1-200x125.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-001-768x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-001-768x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-001-768x480-1-360x225.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-001-768x480-1-360x225.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-001-768x480-1-200x125.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-001-768x480-1-200x125.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-4-768x480-2.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-4-768x480-2.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-4-768x480-2-360x225.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-4-768x480-2-360x225.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-4-768x480-2-200x125.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-4-768x480-2-200x125.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/laminowanie-rur-ecotech-840x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/laminowanie-rur-ecotech-840x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/laminowanie-rur-ecotech-840x480-1-360x206.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/laminowanie-rur-ecotech-840x480-1-360x206.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/laminowanie-rur-ecotech-840x480-1-200x114.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/laminowanie-rur-ecotech-840x480-1-200x114.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/laminowanie-rur-stalowych-ecotech-840x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/laminowanie-rur-stalowych-ecotech-840x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/laminowanie-rur-stalowych-ecotech-840x480-1-360x206.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/laminowanie-rur-stalowych-ecotech-840x480-1-360x206.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/laminowanie-rur-stalowych-ecotech-840x480-1-200x114.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/laminowanie-rur-stalowych-ecotech-840x480-1-200x114.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/malowanie-rur-2-840x480-1.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/malowanie-rur-2-840x480-1.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/malowanie-rur-2-840x480-1-360x206.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/malowanie-rur-2-840x480-1-360x206.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/malowanie-rur-2-840x480-1-200x114.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/malowanie-rur-2-840x480-1-200x114.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/malowanie-rur-840x480-1.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/malowanie-rur-840x480-1.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/malowanie-rur-840x480-1-360x206.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/malowanie-rur-840x480-1-360x206.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/malowanie-rur-840x480-1-200x114.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/malowanie-rur-840x480-1-200x114.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-2-1.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-2-1.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-3-840x480-1.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-3-840x480-1.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-3-840x480-1-360x206.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-3-840x480-1-360x206.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-3-840x480-1-200x114.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-3-840x480-1-200x114.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-840x480-1.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-840x480-1.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-840x480-1-360x206.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-840x480-1-360x206.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-840x480-1-200x114.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-840x480-1-200x114.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-6-840x480-1.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-6-840x480-1.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-6-840x480-1-360x206.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-6-840x480-1-360x206.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-6-840x480-1-200x114.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-6-840x480-1-200x114.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-4-840x480-1.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-4-840x480-1.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-4-840x480-1-360x206.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-4-840x480-1-360x206.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-4-840x480-1-200x114.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/izolowanie-rur-stalowych-4-840x480-1-200x114.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-840x480-1.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-840x480-1.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-840x480-1-360x206.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-840x480-1-360x206.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-840x480-1-200x114.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-840x480-1-200x114.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/eco-tech-banner-1-840x480-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/eco-tech-banner-1-840x480-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/eco-tech-banner-1-840x480-1-360x206.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/eco-tech-banner-1-840x480-1-360x206.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/eco-tech-banner-1-840x480-1-200x114.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/eco-tech-banner-1-840x480-1-200x114.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/spawanie-konstrukcji.jpeg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/spawanie-konstrukcji.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/spawanie1-1-840x480.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/spawanie1-1-840x480.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-spawanie-840x480.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-spawanie-840x480.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/spawanie1-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/spawanie1-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/rury-stalowe-spawanie.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/rury-stalowe-spawanie.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/05/glowne1-1.png",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/05/glowne1-1.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/ecotech-group-zwijanie-rur-walcowanie-blach-galeria_3-660x365-1.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/ecotech-group-zwijanie-rur-walcowanie-blach-galeria_3-660x365-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-wzdluznym.jpeg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-wzdluznym.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-001.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-001.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-wzdluznym_1-660x365.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-wzdluznym_1-660x365.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-wzdluznym_1.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-wzdluznym_1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-spiralnym.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/rury-stalowe-ze-szwem-spiralnym.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/Rury-stalowe-ze-szwem-spiralnym-.jpeg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/Rury-stalowe-ze-szwem-spiralnym-.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/cache/autoptimize/autoptimize_single_f6721e0702d8bf9033300b329a0e72de.php?ver=1779283579",
+    "path": "/legacy-assets/en/wp-content/cache/autoptimize/autoptimize_single_f6721e0702d8bf9033300b329a0e72de.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/05/hatboru-zdj-5-1-840x480.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/05/hatboru-zdj-5-1-840x480.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/05/hatboru-zdj.-3-1-840x480.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/05/hatboru-zdj.-3-1-840x480.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/05/rury-gazowe_katalog-1-840x480.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/05/rury-gazowe_katalog-1-840x480.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/05/rury-gazowe-3-1-840x480.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/05/rury-gazowe-3-1-840x480.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/05/rating1.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/05/rating1.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/05/worldwide1.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/05/worldwide1.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/05/thumbs-up1.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/05/thumbs-up1.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/05/customer-service1.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/05/customer-service1.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/06/construction-drawings-with-tools-wooden-table-isolated-white-background_292052-1826.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/06/construction-drawings-with-tools-wooden-table-isolated-white-background_292052-1826.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2026/06/ceny-stali.webp",
+    "path": "/legacy-assets/en/wp-content/uploads/2026/06/ceny-stali.webp"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-001-768x480.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-001-768x480.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-2-840x480.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-2-840x480.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_1.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_1-660x365.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/ecotech-group-rury-stalowe-ze-szwem-spiralnym_1-660x365.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/rury-stalowe-bez-szwu-1.jpeg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/rury-stalowe-bez-szwu-1.jpeg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2021/08/hydrostation-rhodopi-mountains-bulgaria-1.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2021/08/hydrostation-rhodopi-mountains-bulgaria-1.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/10/Badanie-wytrzymalosci-stalowych-rur1.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/10/Badanie-wytrzymalosci-stalowych-rur1.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/10/Stalowa-rura-na-projekcie-technicznym1-290x170.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/10/Stalowa-rura-na-projekcie-technicznym1-290x170.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/10/Stalowe-rury-na-terenie-przemyslowym1.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/10/Stalowe-rury-na-terenie-przemyslowym1.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/11/Fabryka-stalowych-rur-w-blekitnej-mgle1.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/11/Fabryka-stalowych-rur-w-blekitnej-mgle1.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/12/eco-tech-kolnierze-rurowe-compress.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/12/eco-tech-kolnierze-rurowe-compress.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/blocks/cover/style.min.css",
+    "path": "/legacy-assets/wp-includes/blocks/cover/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/cache/wpfc-minified/d6qukzrg/c4si9.css",
+    "path": "/legacy-assets/wp-content/cache/wpfc-minified/d6qukzrg/c4si9.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/11/kolnierze-scaled.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/11/kolnierze-scaled.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/11/kolnierze-1536x699.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/11/kolnierze-1536x699.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/11/kolnierze-2048x932.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/11/kolnierze-2048x932.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/11/kolnierze-360x164.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/11/kolnierze-360x164.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/11/kolnierze-200x91.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/11/kolnierze-200x91.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/gp-premium/blog/functions/js/infinite-scroll.pkgd.min.js?ver=3.0.6",
+    "path": "/legacy-assets/wp-content/plugins/gp-premium/blog/functions/js/infinite-scroll.pkgd.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/gp-premium/blog/functions/js/scripts.min.js?ver=2.5.6",
+    "path": "/legacy-assets/wp-content/plugins/gp-premium/blog/functions/js/scripts.min.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/woocommerce-products-filter/js/woof_sid.js?ver=2.2.9.4",
+    "path": "/legacy-assets/wp-content/plugins/woocommerce-products-filter/js/woof_sid.js"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/11/OWS_2026_PL.pdf",
+    "path": "/legacy-assets/wp-content/uploads/2026/11/OWS_2026_PL.pdf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2026/05/hatboru-zdj-5-1.png",
+    "path": "/legacy-assets/wp-content/uploads/2026/05/hatboru-zdj-5-1.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/blocks/gallery/style.min.css",
+    "path": "/legacy-assets/wp-includes/blocks/gallery/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/blocks/image/style.min.css",
+    "path": "/legacy-assets/wp-includes/blocks/image/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-includes/blocks/separator/style.min.css",
+    "path": "/legacy-assets/wp-includes/blocks/separator/style.min.css"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/10/co-nas-wyroznia.png",
+    "path": "/legacy-assets/wp-content/uploads/2022/10/co-nas-wyroznia.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/plugins/easy-accordion-free/public/assets/ea_loader.svg",
+    "path": "/legacy-assets/wp-content/plugins/easy-accordion-free/public/assets/ea_loader.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2021/04/rury-stalowe-2-compress.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2021/04/rury-stalowe-2-compress.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/rodzaje-compress.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/rodzaje-compress.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/kalkulator.png",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/kalkulator.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/wp-content/uploads/2022/06/business-customer-service-support.jpg",
+    "path": "/legacy-assets/wp-content/uploads/2022/06/business-customer-service-support.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/uploads/2022/07/wynajem-rur.jpg",
+    "path": "/legacy-assets/en/wp-content/uploads/2022/07/wynajem-rur.jpg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/carousel-block/blocks/vendor/slick/ajax-loader.gif",
+    "path": "/legacy-assets/en/wp-content/plugins/carousel-block/blocks/vendor/slick/ajax-loader.gif"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/carousel-block/blocks/vendor/slick/fonts/slick.eot",
+    "path": "/legacy-assets/en/wp-content/plugins/carousel-block/blocks/vendor/slick/fonts/slick.eot"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/carousel-block/blocks/vendor/slick/fonts/slick.woff",
+    "path": "/legacy-assets/en/wp-content/plugins/carousel-block/blocks/vendor/slick/fonts/slick.woff"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/carousel-block/blocks/vendor/slick/fonts/slick.ttf",
+    "path": "/legacy-assets/en/wp-content/plugins/carousel-block/blocks/vendor/slick/fonts/slick.ttf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/carousel-block/blocks/vendor/slick/fonts/slick.svg#slick",
+    "path": "/legacy-assets/en/wp-content/plugins/carousel-block/blocks/vendor/slick/fonts/slick.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/fonts/star.eot",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/fonts/star.eot"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/fonts/star.woff",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/fonts/star.woff"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/fonts/star.ttf",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/fonts/star.ttf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/fonts/star.svg#star",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/fonts/star.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.eot",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.eot"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.ttf",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.ttf"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.svg#WooCommerce",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/images/icons/loader.svg",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/images/icons/loader.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/visa.svg",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/visa.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/mastercard.svg",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/mastercard.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/laser.svg",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/laser.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/diners.svg",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/diners.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/maestro.svg",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/maestro.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/jcb.svg",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/jcb.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/amex.svg",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/amex.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/discover.svg",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/discover.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.png",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.png"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.svg",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.svg"
+  },
+  {
+    "source": "https://ecotechgroup.pl/en/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/preloader.gif",
+    "path": "/legacy-assets/en/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/preloader.gif"
+  }
+]

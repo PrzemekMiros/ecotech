@@ -1,10 +1,14 @@
 export type SchemaNode = Record<string, unknown>;
+import { preservedPath } from './seo-migration.mjs';
 export type Breadcrumb = { name: string; path: string };
 
 export const siteUrl = 'https://ecotechgroup.pl';
 export const organizationId = `${siteUrl}/#organization`;
 export const absoluteUrl = (path: string) => new URL(path, siteUrl).href;
-export const pageUrl = (path: string) => absoluteUrl(path === '/' ? '/' : `${path.replace(/\/$/, '')}/`);
+export const pageUrl = (path: string) => {
+  const preserved = preservedPath(path);
+  return absoluteUrl(preserved === '/' ? '/' : `${preserved.replace(/\/$/, '')}/`);
+};
 export const serializeSchema = (data: unknown) => JSON.stringify(data).replace(/</g, '\\u003c');
 
 const sections: Record<string, string> = {

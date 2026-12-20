@@ -4,6 +4,7 @@ import { isPipeFilterUrl } from './lib/pipe-filters.mjs';
 import { maintenanceResponse } from './lib/maintenance.mjs';
 import { agentLinks, homeMarkdown, acceptsMarkdown } from './lib/agent-resources';
 import { pageToMarkdown, varyByRepresentation } from './lib/page-markdown';
+import { migrationResponse } from './lib/seo-migration.mjs';
 
 const AI_USER_AGENTS = /(?:GPTBot|ChatGPT-User|ClaudeBot|Claude-SearchBot|PerplexityBot|OAI-SearchBot)/i;
 const BINARY_ASSET = /\.(?:pdf|docx|xlsx|zip)$/i;
@@ -14,6 +15,9 @@ export const onRequest = defineMiddleware(async (context, next) => {
   const { request, url } = context;
   const maintenanceMode = (process.env.MAINTENANCE_MODE ?? import.meta.env.MAINTENANCE_MODE)?.toLowerCase() === 'true';
   if (maintenanceMode && !context.isPrerendered) return maintenanceResponse();
+
+  const migration = migrationResponse(request);
+  if (migration) return migration;
 
   if (/^\/uslugi\/(?:ciecie-plazmowe-cnc-wypalanie-blach-cnc|demontaz-rurociagow-stalowych)\/?$/.test(url.pathname)) {
     return context.redirect('https://ecotechgroup.pl/uslugi/', 301);

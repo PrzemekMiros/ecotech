@@ -1,5 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
+/* WordPress snapshots keep their own CSS; they are not Tailwind templates. */
+@source not "../data/legacy-pages";
+@source not "../../public/legacy-assets";
+@source not "../../tmp";
 
 :root {
   --step--2: clamp(0.64rem, 0.6556rem + -0.0201vw, 0.651rem);

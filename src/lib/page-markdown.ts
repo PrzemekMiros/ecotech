@@ -52,7 +52,9 @@ export function pageToMarkdown(html: string, pageUrl: URL): string | null {
     const start = heading.index! + heading[0].length;
     return `${markdown.slice(0, start)}\n\n${metadata}${markdown.slice(start)}\n`;
   }
-  return `${metadata}\n\n${markdown}\n`;
+  // Legacy WordPress templates can put their heading outside <main>.
+  const title = (document.querySelector('h1')?.text || document.querySelector('title')?.text)?.replace(/\s+/g, ' ').trim();
+  return `${title ? `# ${title}\n\n` : ''}${metadata}\n\n${markdown}\n`;
 }
 
 export function varyByRepresentation(headers: Headers): void {

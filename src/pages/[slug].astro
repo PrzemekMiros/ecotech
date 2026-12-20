@@ -4,16 +4,17 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import ContactFormHandler from '../components/ContactFormHandler.astro';
 import { absoluteUrl, pageUrl } from '../lib/structured-data';
 import { getImageDimensions } from '../lib/image-dimensions.mjs';
+import { aliasesFor } from '../lib/seo-migration.mjs';
 
 export const prerender = true;
 
 export async function getStaticPaths() {
   const products = await getCollection('steelPipeProducts');
 
-  return products.map((product) => ({
-    params: { slug: product.data.slug },
+  return products.flatMap((product) => [product.data.slug, ...aliasesFor(`/${product.data.slug}/`).map(path => path.replace(/^\/|\/$/g, ''))].map(slug => ({
+    params: { slug },
     props: { product }
-  }));
+  })));
 }
 
 interface Props {
