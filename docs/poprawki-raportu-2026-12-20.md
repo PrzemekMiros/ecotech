@@ -41,3 +41,13 @@ Numery poniżej odpowiadają punktom dokumentu.
 ## Dane potrzebne do zakończenia pozostałych punktów
 
 Pełna nazwa rejestrowa spółki; rok rozpoczęcia działalności; uzgodniony komunikat o zapasie magazynowym; funkcja autora; dokumentacja gatunków, norm, grubości i średnic rur; zakresy produkcji i izolowania; konstrukcja rur dwudzielnych; maksymalne profile HEA/IPE; zakresy temperatur i specyfikacja rezystancji izolacji.
+
+## Uzupełnienie lokalne — 23.12.2026
+
+- W laminowaniu poprawiono również trzy pominięte wystąpienia „żywiczno szklanego” na „żywiczno-szklanego” i literówkę „łaściwościom” na „właściwościom”.
+- W spawaniu poprawiono zdanie na „długość odcinków rur, aby sprostać wymogom danej inwestycji”.
+- W artykule o sposobach łączenia rur poprawiono drugi opis materiałów kołnierzy: polipropylen nie jest już zaliczany do metali, a dobór dotyczy materiału, nie wyłącznie rodzaju stali.
+- Poprawki dotyczące dwuteowników, skupu i usunięcia ceny 80 groszy były już obecne w lokalnych plikach. Kontrola strony testowej wykazała, że nie wszystkie lokalne poprawki są tam widoczne.
+- Pozostawiono bez zmian niepotwierdzone grubości ścianek i pozostałe dane techniczne wymienione powyżej.
+- Zgodnie z dyspozycją użytkownika zmiany pozostają lokalne. Nie zmieniano Sanity ani nie publikowano strony. Przy `CONTENT_SOURCE=sanity` przed przyszłą publikacją trzeba przenieść poprawki do odpowiednich dokumentów CMS, a następnie przebudować stronę; sam deploy lokalnych plików Markdown nie aktualizuje CMS.
+- Weryfikacja po uzupełnieniu: `npm run build` i `git diff --check` zakończyły się powodzeniem. Sześć lokalnych stron zwróciło HTTP 200; przeszło 21 kontroli obecności poprawionych i braku starych sformułowań oraz kontrola bezpośredniego linku do kołnierzy w wyrenderowanym HTML. Nie wykonywano kontroli wizualnej w przeglądarce.

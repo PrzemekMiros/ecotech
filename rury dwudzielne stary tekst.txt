@@ -1,0 +1,42 @@
+<div>
+<figure class="wp-block-gallery columns-4 is-cropped">
+<p>
+Rury dwudzielne inaczej zwane są rurami osłonowymi. Wszystko z racji ich funkcji, jaką jest zabezpieczanie istniejącej infrastruktury w formie rur lub przewodów.
+Rury stalowe dwudzielne często ochraniają instalacje elektroenergetyczne, teletechniczne czy też gazowe.
+</p>
+<figure class="wp-block-gallery columns-4 is-cropped">
+<ul class="blocks-gallery-grid">
+ 	<li class="blocks-gallery-item">
+<figure><a class="fancybox image" href="https://ecotechgroup.pl/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-001.jpg" rel="gallery-0"><img class="wp-image-11872" src="https://ecotechgroup.pl/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-001-768x480.jpg" alt="Montaż rur stalowych dwudzielnych" width="768" height="480" data-id="11872" data-full-url="https://ecotechgroup.pl/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-001.jpg" data-link="https://ecotechgroup.pl/photo-2021-08-18-13-03-001/" /></a></figure>
+</li>
+ 	<li class="blocks-gallery-item">
+<figure><a class="fancybox image" href="https://ecotechgroup.pl/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-2.jpg" rel="gallery-0"><img class="wp-image-11870" src="https://ecotechgroup.pl/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-2-840x480.jpg" alt="Montaż rur stalowych dwudzielnych" width="840" height="480" data-id="11870" data-full-url="https://ecotechgroup.pl/wp-content/uploads/2022/06/PHOTO-2021-08-18-13-03-00-2.jpg" data-link="https://ecotechgroup.pl/photo-2021-08-18-13-03-00-2/" /></a></figure>
+</li>
+</ul>
+</figure>
+<div>
+
+Nie ma przeszkód, aby były stosowane również w ochronie instalacji podziemnych. Posiadają one bowiem powłoki antykorozyjne, dzięki czemu z powodzeniem mogą funkcjonować w wilgotnym środowisku.
+<h2>Rury dwudzielne stalowe - osłonowe</h2>
+W ofercie Eco-Tech dostępne są rury dwudzielne wygodne w użytkowaniu. Charakteryzują się bowiem łatwym i szybkim montażem oraz demontażem. Zróżnicowane wymiary wyrobów to możliwość dopasowania rury dwudzielnej do potrzeb i ograniczeń przestrzennych instalacji. Rury osłonowe zostały wytworzone z gatunków stali zapewniających im wysoką trwałość oraz anty korozyjność.
+<h2>Dlaczego rury dwudzielne?</h2>
+Rury dwudzielne umożliwiają szybkie i skuteczne zabezpieczenie bez ingerencji w istniejący rurociąg. To zastosowanie skraca czas usuwania awarii i obniża koszty prac naprawczych. Prosta instalacja znacznie skraca czas odtworzenia pełnej funkcjonalności rur osłonowych.
+<h2 class="heading-content style-1">Zalety zastosowania rur stalowych dwudzielnych</h2>
+<div class="col-md-12">
+<div class="vc_row wpb_row vc_row-fluid vc_custom_1418650600843">
+<div class="wpb_column vc_column_container vc_col-sm-12">
+<div class="vc_column-inner">
+<div class="wpb_wrapper">
+<ul class="list offer_long">
+ 	<li>prosta instalacja,</li>
+ 	<li>wysoka wytrzymałość na obciążenia,</li>
+ 	<li>skrócony czas usuwania awarii,</li>
+ 	<li>ochrona instalacji wewnętrznych,</li>
+ 	<li>zabezpieczenie przed niekorzystnym działaniem korozyjnym</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></figure>

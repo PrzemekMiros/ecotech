@@ -16,6 +16,7 @@ if (!post) return Astro.rewrite('/404');
 if (!Astro.url.pathname.endsWith('/')) return Astro.redirect(`/${post.data.slug}/${Astro.url.search}`, 301);
 if (!post.rendered?.html) throw new Error(`Missing rendered article: ${post.data.slug}`);
 const article = prepareArticle(post.rendered.html);
+const authorName = post.data.authorOrganization ?? author.name;
 const modifiedDate = post.data.dateModified ?? post.data.pubDate;
 const glossary = post.data.glossary;
 const keyTakeaways = post.data.keyTakeaways ?? [];
@@ -67,7 +68,9 @@ const toc = [
   '@type': 'BlogPosting', headline: post.data.title, description: post.data.description,
   datePublished: post.data.pubDate.toISOString(), dateModified: modifiedDate.toISOString(), inLanguage: 'pl-PL',
   image: absoluteUrl(post.data.image ?? '/img/main/hero-industrial-pipes.jpg'),
-  author: { '@type': 'Person', '@id': 'https://ecotechgroup.pl/#adam-iwanowski', name: author.name, jobTitle: author.role, worksFor: { '@id': organizationId }, ...(author.sameAs.length ? { sameAs: author.sameAs } : {}) },
+  author: post.data.authorOrganization
+    ? { '@type': 'Organization', '@id': organizationId, name: authorName }
+    : { '@type': 'Person', '@id': 'https://ecotechgroup.pl/#adam-iwanowski', name: author.name, jobTitle: author.role, worksFor: { '@id': organizationId }, ...(author.sameAs.length ? { sameAs: author.sameAs } : {}) },
   publisher: { '@id': organizationId },
   mainEntityOfPage: { '@id': `${pageUrl(Astro.url.pathname)}#webpage` }
 }, ...[faqSchema, glossarySchema, howToSchema].filter((item) => item !== null)]}>
@@ -173,11 +176,11 @@ const toc = [
               </section>
             )}
 
-            <div class="mt-10 flex items-center gap-4 border-y border-ink/10 py-4" aria-label={`Autor: ${author.name}`}>
-              <div class="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent-1 text-sm font-semibold text-white" aria-hidden="true">AI</div>
+            <div class="mt-10 flex items-center gap-4 border-y border-ink/10 py-4" aria-label={`Autor: ${authorName}`}>
+              <div class="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent-1 text-sm font-semibold text-white" aria-hidden="true">{post.data.authorOrganization ? 'ET' : 'AI'}</div>
               <div>
-                <p class="text-sm font-semibold text-ink">{author.name}</p>
-                <p class="mt-0.5 text-sm text-ink/60">{author.role}</p>
+                <p class="text-sm font-semibold text-ink">{authorName}</p>
+                {!post.data.authorOrganization && <p class="mt-0.5 text-sm text-ink/60">{author.role}</p>}
               </div>
             </div>
 

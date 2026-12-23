@@ -38,6 +38,7 @@ export const schemaTypes = [
     preview: { select: { title: 'formPage', subtitle: 'submittedAt' } },
   }),
   document('news', 'Aktualności', [date(), source(), ...images,
+    field('authorOrganization', 'Autor zbiorowy (opcjonalnie)'),
     defineField({ name: 'dateModified', title: 'Data modyfikacji treści', type: 'date', description: 'Zmieniaj po redakcji treści, nie przy każdym wdrożeniu.' }),
     defineField({ name: 'keyTakeaways', title: 'Kluczowe wnioski', type: 'array', of: [{ type: 'string' }], validation: rule => rule.min(3).max(4) }),
     objectArray('glossary', 'Słownik tematyczny', [field('term', 'Pojęcie', 'string', true), field('definition', 'Definicja', 'text', true)]),

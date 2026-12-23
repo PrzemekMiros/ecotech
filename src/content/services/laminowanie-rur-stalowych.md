@@ -71,11 +71,11 @@ imageAlt: "||"
 
 <div class="wp-block-columns">
 <div class="wp-block-column" style="flex-basis:75%">
-<p>To zaawansowany materiał kompozytowy, uzyskiwany w wyniku starannie kontrolowanego procesu impregnacji warstwy szklanej wysokiej jakości żywicami. Stanowi on efektywne rozwiązanie, szczególnie w kontekście ochrony rur stalowych, dzięki unikalnym łaściwościom obu głównych składników tego kompozytu.</p>
+<p>To zaawansowany materiał kompozytowy, uzyskiwany w wyniku starannie kontrolowanego procesu impregnacji warstwy szklanej wysokiej jakości żywicami. Stanowi on efektywne rozwiązanie, szczególnie w kontekście ochrony rur stalowych, dzięki unikalnym właściwościom obu głównych składników tego kompozytu.</p>
 
 
 
-<h3 class="wp-block-heading">Proces powstawania laminatu żywiczno szklanego</h3>
+<h3 class="wp-block-heading">Proces powstawania laminatu żywiczno-szklanego</h3>
 
 
 
@@ -91,7 +91,7 @@ imageAlt: "||"
 
 
 
-<h3 class="wp-block-heading">Właściwości laminatu żywiczno szklanego</h3>
+<h3 class="wp-block-heading">Właściwości laminatu żywiczno-szklanego</h3>
 
 
 
@@ -107,7 +107,7 @@ imageAlt: "||"
 
 
 
-<p>System powłok z laminatu żywiczno szklanego to jeden z najwytrzymalszych z dostępnych rodzajów powłok zewnętrznej ochrony mechanicznej rurociągów. Może być stosowany jako warstwa ochrony mechanicznej powłok przeciwkorozyjnych rurociągów i połączeń spawanych, takich jak polietylen (PE), polipropylen (PP).</p>
+<p>System powłok z laminatu żywiczno-szklanego to jeden z najwytrzymalszych z dostępnych rodzajów powłok zewnętrznej ochrony mechanicznej rurociągów. Może być stosowany jako warstwa ochrony mechanicznej powłok przeciwkorozyjnych rurociągów i połączeń spawanych, takich jak polietylen (PE), polipropylen (PP).</p>
 
 
 

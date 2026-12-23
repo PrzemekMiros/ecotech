@@ -33,7 +33,7 @@ imageAlt: "spawanie1-1"
 
 
 
-<p><strong><a href="/produkty/kolnierze-rurowe/">Kołnierze rurowe</a> </strong>to rozwiązanie, które sprawdzi się w przypadku większych rur stalowych, których z różnych względów nie da się ze sobą zespawać. Takie kołnierze to elementy wykonane z metalu: stali nierdzewnej, węglowej, stopowej, a także żeliwa i polipropylenu. Rodzaj stali powinien być dostosowany do specyfiki instalacji, m.in. tego, jakie substancje będą transportowane za jej pomocą, w jakiej temperaturze i pod jakim ciśnieniem.</p>
+<p><strong><a href="/produkty/kolnierze-rurowe/">Kołnierze rurowe</a> </strong>to rozwiązanie, które sprawdzi się w przypadku większych rur stalowych, których z różnych względów nie da się ze sobą zespawać. Takie kołnierze to elementy wykonane z różnych materiałów, w tym stali nierdzewnej, węglowej i stopowej, żeliwa oraz polipropylenu. Materiał powinien być dostosowany do specyfiki instalacji, m.in. tego, jakie substancje będą transportowane za jej pomocą, w jakiej temperaturze i pod jakim ciśnieniem.</p>
 
 
 

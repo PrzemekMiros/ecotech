@@ -5,6 +5,7 @@ const news = defineCollection({
   loader: contentLoader('news', './src/content/blog'),
   schema: z.object({
     title: z.string(),
+    authorOrganization: z.string().optional(),
     pubDate: z.coerce.date(),
     dateModified: z.coerce.date().optional(),
     keyTakeaways: z.array(z.string().min(1)).min(3).max(4).optional(),

@@ -6,7 +6,7 @@ import { isExcludedFromIndexing, excludedArticleSlugs } from '../src/lib/indexin
 
 const base = process.argv[2] || 'http://127.0.0.1:4321';
 const files = (await readdir('src/content/blog')).filter(file => file.endsWith('.md'));
-assert.equal(files.length, 30);
+assert.ok(files.length >= 31);
 assert.equal(excludedArticleSlugs.size, 9);
 let questions = 0, howTos = 0;
 const glossaryVariants = new Set();
@@ -36,7 +36,10 @@ for (const file of files) {
   assert.deepEqual(facts.map(node => node.textContent), data.keyTakeaways);
   const graph = JSON.parse(page.querySelector('script[type="application/ld+json"]').textContent)['@graph'];
   const posting = graph.find(node => node['@type'] === 'BlogPosting');
-  assert.equal(posting.author.worksFor['@id'], 'https://ecotechgroup.pl/#organization');
+  if (data.authorOrganization) {
+    assert.equal(posting.author['@type'], 'Organization');
+    assert.equal(posting.author.name, data.authorOrganization);
+  } else assert.equal(posting.author.worksFor['@id'], 'https://ecotechgroup.pl/#organization');
   assert.equal(posting.dateModified, new Date(data.dateModified).toISOString());
   assert.ok(new Date(posting.dateModified) >= new Date(posting.datePublished));
   assert.equal(page.querySelector('[data-date-modified]').getAttribute('datetime'), posting.dateModified);
